@@ -187,7 +187,6 @@ public static class LanguageManager
         MainPatch.Instance.RefreshCurrentScene();
 
         LanguageOptions.RefreshText();
-        LoadingTextPatch.UpdateLoadingText();
     }
 
     public static bool ReloadLanguages()

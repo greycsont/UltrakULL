@@ -11,18 +11,8 @@ using static UltrakULL.SceneObjects;
 namespace UltrakULL.Harmony_Patches;
 
 [HarmonyPatch(typeof(SceneHelper))]
-public class LoadingTextPatch
+public class SceneHelperPatch
 {
-    public static TextMeshProUGUI loadingText;
-    
-    public static void UpdateLoadingText()
-    {
-        if(loadingText != null)
-        {
-            loadingText.text = LanguageManager.CurrentLanguage.misc.loading;
-        }
-    }
-
     /// <summary>
     /// This patch will active after scene loaded
     /// not when loading blocker enabled
@@ -31,9 +21,10 @@ public class LoadingTextPatch
     [HarmonyPatch(nameof(SceneHelper.OnSceneLoaded))] [HarmonyPostfix]
     public static void LoadingTextPatch_Postfix(SceneHelper __instance)
     {
-        if(LanguageManager.IsEnglish) return;
+        if(LanguageManager.IsEnglish) 
+            return;
 
-        loadingText = GetTextMeshProUGUI(FindDescendant(__instance.loadingBlocker,"Panel","Text"));
-        loadingText.text = LanguageManager.CurrentLanguage.misc.loading;
+        __instance.loadingBlocker.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.misc.loading,
+            path: ["Panel", "Text"]);
     }
 }
