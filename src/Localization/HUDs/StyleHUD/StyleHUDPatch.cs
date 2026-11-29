@@ -8,17 +8,16 @@ using UnityEngine.Assertions.Must;
 
 namespace UltrakULL.Harmony_Patches;
 
-[NeedDebugMode]
 [HarmonyPatch(typeof(StyleHUD))]
 public static class StyleHudPatch
 {
     [HarmonyPatch(nameof(StyleHUD.GetLocalizedName))] [HarmonyPrefix]
-    public static bool GetLocalizedName_MyPatch(string id, StyleHUD __instance, Dictionary<string, string> ___idNameDict, ref string __result)
+    public static bool GetLocalizedName_MyPatch(string id, StyleHUD __instance, ref string __result)
     {
         if (LanguageManager.IsEnglish)
             return true;
 
-        string result = StyleBonusStrings.GetLocalizedStyle(id, ___idNameDict.ContainsKey(id));
+        string result = StyleBonusStrings.GetLocalizedStyle(id, __instance.idNameDict.ContainsKey(id));
         if (result == null)
             return true;
 

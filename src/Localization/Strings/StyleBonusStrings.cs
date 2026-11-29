@@ -5,18 +5,12 @@ namespace UltrakULL;
 
 public static class StyleBonusStrings
 {
-    // Single entry point for StyleHUD.GetLocalizedName. Returns the localized style text, or null to
-    // let the game keep its original. An empty string from the id-dictionary intentionally hides the
-    // bonus, so it is passed through as-is (only the display-name path treats empty as "not found").
+    // You may wondering why there's two f functions
+    //   one is for the style bonus in the hardcoded dictionary
+    //   the other one is for directly passing the bonus to the func
     public static string GetLocalizedStyle(string id, bool inGameDict)
     {
-        string result = inGameDict ? GetStyleBonusDictionary(id) : GetTranslatedStyleBonus(id);
-
-        if (string.IsNullOrEmpty(result))
-            return inGameDict ? result : null;
-
-        if (string.IsNullOrEmpty(Regex.Replace(result, "<.*?>", "").Trim()))
-            return null;
+        var result = inGameDict ? GetStyleBonusDictionary(id) : GetStyleBonus(id);
 
         return result;
     }
@@ -292,28 +286,6 @@ public static class StyleBonusStrings
                 Logging.Warn("Missing style translation: " + text);
                 return null;
         }
-    }
-
-    private static string GetTranslatedStyleBonus(string inputBonus)
-    {
-        string styleBonus = GetStyleBonus(inputBonus);
-        if (styleBonus == null)
-            return null;
-
-        string colorOpen = "";
-        string colorClose = "";
-
-        var match = Regex.Match(inputBonus, @"<color=([^>]+)>");
-        if (match.Success)
-        {
-            colorOpen = match.Value;
-            colorClose = "</color>";
-        }
-
-        if (styleBonus.Contains("<color="))
-            return styleBonus;
-
-        return colorOpen + styleBonus + colorClose;
     }
 
     // The style_weaponxxxxx should have a placeholder for formatting
