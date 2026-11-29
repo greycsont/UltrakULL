@@ -185,7 +185,7 @@ public static class LocalizePInResultsScreen
     public static string LocalizeP(string P)
     {
         return (
-            "<color=orange>" + LanguageManager.CurrentLanguage.shop.shop_moneyCount + "</color>"
+            "<color=orange>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.shop.shop_moneyCount)
         ).Or(P);
     }
 }
