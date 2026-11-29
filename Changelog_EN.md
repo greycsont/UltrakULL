@@ -12,6 +12,7 @@ New field:
 - Add `sandbox.sandbox_shop_loading`
 - Add `secretLevels.secretLevels_fifth_leaderboard_global` and `secretLevels.secretLevels_fifth_leaderboard_friend` for localizing the fish leaderboards category title
 - Add `tutorial.tutorial_introCalibrationExpired`, `tutorial.tutorial_introCalibrationNewCalibrationRequired` and `tutorial.tutorial_introCalibrationBeginningCalibration` for entering the tutorial first time
+- Add `cybergrind.cybergrind_musicSuffixMainTheme`, `cybergrind.cybergrind_musicSuffixShop` and `cybergrind.cybergrind_musicSuffixHallOfShame` for soundtrack's suffix in cybergrind's terminal
 
 Behaviour change:
 - Changed the linebreak in EnemyBios.Discription into two lines
