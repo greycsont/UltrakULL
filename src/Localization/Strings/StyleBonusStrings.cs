@@ -26,13 +26,13 @@ public static class StyleBonusStrings
         switch (inputBonus)
         {
             case "ultrakill.airslam":
-                return "<color=#00ffff>" + LanguageManager.CurrentLanguage.style.style_airslam + "</color>";
+                return "<color=#00ffff>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_airslam);
             case "ultrakill.airshot":
-                return "<color=#00ffff>" + LanguageManager.CurrentLanguage.style.style_airshot + "</color>";
+                return "<color=#00ffff>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_airshot);
             case "ultrakill.attripator":
-                return "<color=#00ffff>" + LanguageManager.CurrentLanguage.style.style_attraptor + "</color>";
+                return "<color=#00ffff>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_attraptor);
             case "ultrakill.arsenal":
-                return "<color=#00ffff>" + LanguageManager.CurrentLanguage.style.style_arsenal + "</color>";
+                return "<color=#00ffff>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_arsenal);
             case "ultrakill.bigheadshot":
                 return LanguageManager.CurrentLanguage.style.style_bigheadshot;
             case "ultrakill.bigkill":
@@ -44,11 +44,11 @@ public static class StyleBonusStrings
             case "ultrakill.cannonballed":
                 return LanguageManager.CurrentLanguage.style.style_cannonballed;
             case "ultrakill.cannonballedfrombounce":
-                return "<color=green>" + LanguageManager.CurrentLanguage.style.style_cannonballedfrombounce + "</color>";
+                return "<color=green>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_cannonballedfrombounce);
             case "ultrakill.cannonboost":
-                return "<color=green>" + LanguageManager.CurrentLanguage.style.style_cannonboost + "</color>";
+                return "<color=green>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_cannonboost);
             case "ultrakill.catapulted":
-                return "<color=#00ffff>" + LanguageManager.CurrentLanguage.style.style_catapulted + "</color>";
+                return "<color=#00ffff>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_catapulted);
             case "ultrakill.chargeback":
                 return LanguageManager.CurrentLanguage.style.style_chargeback;
             case "ultrakill.compressed":
@@ -58,25 +58,25 @@ public static class StyleBonusStrings
             case "ultrakill.disrespect":
                 return LanguageManager.CurrentLanguage.style.style_disrespect;
             case "ultrakill.doublekill":
-                return "<color=orange>" + LanguageManager.CurrentLanguage.style.style_doublekill + "</color>";
+                return "<color=orange>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_doublekill);
             case "ultrakill.downtosize":
-                return "<color=#00ffff>" + LanguageManager.CurrentLanguage.style.style_downtosize + "</color>";
+                return "<color=#00ffff>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_downtosize);
             case "ultrakill.drillpunch":
-                return "<color=green>" + LanguageManager.CurrentLanguage.style.style_drillpunch + "</color>";
+                return "<color=green>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_drillpunch);
             case "ultrakill.drillpunchkill":
-                return "<color=green>" + LanguageManager.CurrentLanguage.style.style_drillpunchkill + "</color>";
+                return "<color=green>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_drillpunchkill);
             case "ultrakill.enraged":
-                return "<color=red>" + LanguageManager.CurrentLanguage.style.style_enraged + "</color>";
+                return "<color=red>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_enraged);
             case "ultrakill.exploded":
                 return LanguageManager.CurrentLanguage.style.style_exploded;
             case "ultrakill.finishedoff":
-                return "<color=#00ffff>" + LanguageManager.CurrentLanguage.style.style_finishedoff + "</color>";
+                return "<color=#00ffff>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_finishedoff);
             case "ultrakill.fireworks":
-                return "<color=#00ffff>" + LanguageManager.CurrentLanguage.style.style_fireworks + "</color>";
+                return "<color=#00ffff>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_fireworks);
             case "ultrakill.fireworksweak":
-                return "<color=#00ffff>" + LanguageManager.CurrentLanguage.style.style_fireworksweak + "</color>";
+                return "<color=#00ffff>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_fireworksweak);
             case "ultrakill.fistfullofdollar":
-                return "<color=#00ffff>" + LanguageManager.CurrentLanguage.style.style_fistfulofdollar + "</color>";
+                return "<color=#00ffff>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_fistfulofdollar);
             case "ultrakill.fried":
                 return LanguageManager.CurrentLanguage.style.style_fried;
             case "ultrakill.friendlyfire":
@@ -84,7 +84,7 @@ public static class StyleBonusStrings
             case "ultrakill.groundslam":
                 return LanguageManager.CurrentLanguage.style.style_groundslam;
             case "ultrakill.halfoff":
-                return "<color=#00ffff>" + LanguageManager.CurrentLanguage.style.style_halfoff + "</color>";
+                return "<color=#00ffff>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_halfoff);
             case "ultrakill.hammerhitgreen":
                 return LanguageManager.CurrentLanguage.style.style_hammerHitGreen;
             case "ultrakill.hammerhitheavy":
@@ -96,57 +96,57 @@ public static class StyleBonusStrings
             case "ultrakill.headshot":
                 return LanguageManager.CurrentLanguage.style.style_headshot;
             case "ultrakill.headshotcombo":
-                return "<color=#00ffff>" + LanguageManager.CurrentLanguage.style.style_headshotcombo + "</color>";
+                return "<color=#00ffff>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_headshotcombo);
             case "ultrakill.homerun":
                 return LanguageManager.CurrentLanguage.style.style_homerun;
             case "ultrakill.iconoclasm":
                 return LanguageManager.CurrentLanguage.style.style_iconoclasm;
             case "ultrakill.instakill":
-                return "<color=green>" + LanguageManager.CurrentLanguage.style.style_instakill + "</color>";
+                return "<color=green>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_instakill);
             case "ultrakill.insurrknockdown":
-                return "<color=green>" + LanguageManager.CurrentLanguage.style.style_insurrknockdown + "</color>";
+                return "<color=green>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_insurrknockdown);
             case "ultrakill.interruption":
-                return "<color=green>" + LanguageManager.CurrentLanguage.style.style_interruption + "</color>";
+                return "<color=green>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_interruption);
             case "ultrakill.kill":
                 return LanguageManager.CurrentLanguage.style.style_kill;
             case "ultrakill.landyours":
                 return LanguageManager.CurrentLanguage.style.style_landyours;
             case "ultrakill.lightningbolt":
-                return "<color=green>" + LanguageManager.CurrentLanguage.style.style_lightningbolt + "</color>";
+                return "<color=green>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_lightningbolt);
             case "ultrakill.limbhit":
                 return LanguageManager.CurrentLanguage.style.style_limbshot;
             case "ultrakill.mauriced":
                 return LanguageManager.CurrentLanguage.style.style_mauriced;
             case "ultrakill.multikill":
-                return "<color=orange>" + LanguageManager.CurrentLanguage.style.style_multikill + "</color>";
+                return "<color=orange>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_multikill);
             case "ultrakill.nailbombed":
                 return LanguageManager.CurrentLanguage.style.style_nailbombed;
             case "ultrakill.nailbombedalive":
-                return "<color=grey>" + LanguageManager.CurrentLanguage.style.style_nailbombed + "</color>";
+                return "<color=grey>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_nailbombed);
             case "ultrakill.overkill":
                 return LanguageManager.CurrentLanguage.style.style_overkill;
             case "ultrakill.parry":
-                return "<color=green>" + LanguageManager.CurrentLanguage.style.style_parry + "</color>";
+                return "<color=green>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_parry);
             case "ultrakill.projectileboost":
-                return "<color=green>" + LanguageManager.CurrentLanguage.style.style_projectileboost + "</color>";
+                return "<color=green>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_projectileboost);
             case "ultrakill.quickdraw":
-                return "<color=#00ffff>" + LanguageManager.CurrentLanguage.style.style_quickdraw + "</color>";
+                return "<color=#00ffff>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_quickdraw);
             case "ultrakill.ricoshot":
-                return "<color=#00ffff>" + LanguageManager.CurrentLanguage.style.style_ricoshot + "</color>";
+                return "<color=#00ffff>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_ricoshot);
             case "ultrakill.secret":
-                return "<color=#00ffff>" + LanguageManager.CurrentLanguage.style.style_secret + "</color>";
+                return "<color=#00ffff>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_secret);
             case "ultrakill.serve":
-                return "<color=#00ffff>" + LanguageManager.CurrentLanguage.style.style_served + "</color>";
+                return "<color=#00ffff>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_served);
             case "ultrakill.strike":
-                return "<color=#00ffff>" + LanguageManager.CurrentLanguage.style.style_strike + "</color>";
+                return "<color=#00ffff>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_strike);
             case "ultrakill.splattered":
                 return LanguageManager.CurrentLanguage.style.style_splattered;
             case "ultrakill.triplekill":
-                return "<color=orange>" + LanguageManager.CurrentLanguage.style.style_triplekill + "</color>";
+                return "<color=orange>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_triplekill);
             case "ultrakill.rocketreturn":
-                return "<color=#00ffff>" + LanguageManager.CurrentLanguage.style.style_rocketreturn + "</color>";
+                return "<color=#00ffff>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_rocketreturn );
             case "ultrakill.roundtrip":
-                return "<color=green>" + LanguageManager.CurrentLanguage.style.style_roundtrip + "</color>";
+                return "<color=green>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_roundtrip);
             case "ultrakill.terminalvelocity":
                 return LanguageManager.CurrentLanguage.style.style_terminalvelocity;
             case "ultrakill.heartbreak":
@@ -181,7 +181,7 @@ public static class StyleBonusStrings
         switch (text)
         {
             case "CONDUCTOR":
-                return "<color=#00FFFF>" + LanguageManager.CurrentLanguage.style.style_conductor + "</color>";
+                return "<color=#00FFFF>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_conductor);
             case "CRUSHED":
                 return LanguageManager.CurrentLanguage.style.style_crushed;
             case "FALL":
@@ -191,7 +191,7 @@ public static class StyleBonusStrings
             case "GROOVY":
                 return LanguageManager.CurrentLanguage.style.style_groovy;
             case "GUARD BREAK":
-                return "<color=green>" + LanguageManager.CurrentLanguage.style.style_guardbreak + "</color>";
+                return "<color=green>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_guardbreak);
             case "HEAVY LIGHT":
                 return LanguageManager.CurrentLanguage.style.style_heavylight;
             case "MINCED":
@@ -245,39 +245,39 @@ public static class StyleBonusStrings
             case "ZAPPED":
                 return LanguageManager.CurrentLanguage.style.style_zapped;
             case "BISHOP CAPTURE":
-                return "<color=green>" + LanguageManager.CurrentLanguage.style.style_bishopcapture + "</color>";
+                return "<color=green>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_bishopcapture);
             case "BISHOP PROMOTION":
-                return "<color=green>" + LanguageManager.CurrentLanguage.style.style_bishoppromo + "</color>";
+                return "<color=green>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_bishoppromo);
             case "BLACK WINS":
-                return "<color=orange>" + LanguageManager.CurrentLanguage.style.style_blackwins + "</color>";
+                return "<color=orange>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_blackwins);
             case "BONGCLOUD":
-                return "<color=green>" + LanguageManager.CurrentLanguage.style.style_bongcloud + "</color>";
+                return "<color=green>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_bongcloud );
             case "CASTLED":
-                return "<color=#00FFFF>" + LanguageManager.CurrentLanguage.style.style_castled + "</color>";
+                return "<color=#00FFFF>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_castled);
             case "EN PASSANT":
-                return "<color=#00FFFF>" + LanguageManager.CurrentLanguage.style.style_enpassant + "</color>";
+                return "<color=#00FFFF>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_enpassant);
             case "FOOLS MATE":
-                return "<color=green>" + LanguageManager.CurrentLanguage.style.style_foolsmate + "</color>";
+                return "<color=green>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_foolsmate);
             case "KNIGHT CAPTURE":
-                return "<color=green>" + LanguageManager.CurrentLanguage.style.style_knightcapture + "</color>";
+                return "<color=green>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_knightcapture);
             case "KNIGHT PROMOTION":
-                return "<color=green>" + LanguageManager.CurrentLanguage.style.style_knightpromo + "</color>";
+                return "<color=green>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_knightpromo);
             case "PAWN CAPTURE":
                 return LanguageManager.CurrentLanguage.style.style_pawncapture;
             case "QUEEN CAPTURE":
-                return "<color=red>" + LanguageManager.CurrentLanguage.style.style_queencapture + "</color>";
+                return "<color=red>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_queencapture);
             case "QUEEN PROMOTION":
-                return "<color=green>" + LanguageManager.CurrentLanguage.style.style_queenpromo + "</color>";
+                return "<color=green>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_queenpromo);
             case "ROOK CAPTURE":
-                return "<color=orange>" + LanguageManager.CurrentLanguage.style.style_rookcapture + "</color>";
+                return "<color=orange>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_rookcapture);
             case "ROOK PROMOTION":
-                return "<color=green>" + LanguageManager.CurrentLanguage.style.style_rookpromo + "</color>";
+                return "<color=green>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_rookpromo);
             case "STOP HITTING YOURSELF":
-                return "<color=red>" + LanguageManager.CurrentLanguage.style.style_stophitting + "</color>";
+                return "<color=red>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_stophitting);
             case "ULTRAVICTORY":
-                return "<color=red>" + LanguageManager.CurrentLanguage.style.style_ultravictory + "</color>";
+                return "<color=red>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_ultravictory);
             case "WHITE WINS":
-                return "<color=orange>" + LanguageManager.CurrentLanguage.style.style_whitewins + "</color>";
+                return "<color=orange>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.style.style_whitewins);
             case "LOST IN SPACE":
                 return LanguageManager.CurrentLanguage.style.style_lostinspace;
             case "STARSTRUCK":
