@@ -11,6 +11,7 @@
 - 新增了 `sandbox.sandbox_shop_loading`
 - 新增了 `secretLevels_fifth_leaderboard_global` 和 `secretLevels_fifth_leaderboard_friend` 用于翻译 5-S 的钓鱼排行榜的类别标题
 - 新增了 `tutorial_introCalibrationExpired`, `tutorial_introCalibrationNewCalibrationRequired` and `tutorial_introCalibrationBeginningCalibration` 用于第一次进入教程时的
+- 新增了 `cybergrind.cybergrind_musicSuffixMainTheme`, `cybergrind.cybergrind_musicSuffixShop` and `cybergrind.cybergrind_musicSuffixHallOfShame` 用于cg终端里的本体游戏音乐后缀
 
 修改：
 - EnemyBios.Description 两个描述间的空行从三行变成了两行
