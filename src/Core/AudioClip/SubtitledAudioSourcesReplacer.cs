@@ -39,7 +39,7 @@ public static class SubtitledAudioSourcesReplacer
                 {
                     var subtitleData = objectReference.ToSubtitleData();
 
-                    if (subtitleData.lines.Any(line => !StringHelper.IsEmpty(line.subtitle)))
+                    if (subtitleData.lines.Any(line => !string.IsNullOrEmpty(line.subtitle)))
                         subtitledAudioSource.subtitles = subtitleData;
                 }
             }

@@ -36,7 +36,7 @@ public class SubtitledObjectReference
 
     private static string ColorIfNecessary(string line, string color)
     {
-        if (color == null || StringHelper.IsEmpty(line))
+        if (color == null || string.IsNullOrEmpty(line))
             return line;
 
         return "<color=#" + color + ">" + line + "</color>";

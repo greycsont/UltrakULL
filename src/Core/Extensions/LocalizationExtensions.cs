@@ -59,7 +59,7 @@ public static class LocalizationExtensions
     }
 
     public static string Or(this string translation, string original)
-        => StringHelper.IsEmpty(translation) ? original : Penis(original, translation);
+        => string.IsNullOrEmpty(translation) ? original : Penis(original, translation);
 
     public static string ToUpperIf(this string text, bool uppercase)
         => uppercase ? text.ToUpper() : text;
@@ -105,7 +105,7 @@ public static class LocalizationExtensions
             return null;
 
         foreach (object part in parts)
-            if (part is null || part is string text && StringHelper.IsEmpty(text))
+            if (part is null || part is string text && string.IsNullOrEmpty(text))
                 return null;
 
         try

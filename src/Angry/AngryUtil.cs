@@ -18,7 +18,7 @@ public static class AngryUtil
 
             foreach (var (original, translation) in headers)
             {
-                if (header.text == original && !StringHelper.IsEmpty(translation))
+                if (header.text == original && !string.IsNullOrEmpty(translation))
                 {
                     header.text = translation;
                     break;
