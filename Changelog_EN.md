@@ -1,3 +1,12 @@
+## 1.4.2
+Fix:
+- Fixed the CustomPattern's enable button will not be translated unless you clicked it in first time
+
+Behaviour change:
+- Modified the FishCaught's size to percentage instead of exact value to prevent the loooooooooooooong text fucks unity that resize the fontSize's causes display issue 
+- Now switching language will not change the loadingText's text, cuz I have an idea
+- Replace StringHelper.Empty() to String.IsNullOrEmpty(), without a f crime I made uses Regex.Replace to fix the issue that fixing some StyleBonus doesn't have translation and would returns a colour rich text cuz silly string concat method, now the performance would be improved a lot
+
 ## 1.4.1
 Fix:
 - Fixed the compability with custom enemy's info page

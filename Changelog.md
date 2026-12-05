@@ -1,3 +1,12 @@
+## 1.4.2
+修复：
+- 修复了 CustomPattern 的启用按钮在第一次按下去之前没有正确翻译的问题
+
+修改：
+- 修改了 FishCaught 的大小为百分比而非具体数字防止文本过长 unity 发电修改字体大小导致的显示问题
+- 现在切换语言不会修改 LoadingText 的加载文本，因为我有个神秘想法
+- 移除了 StringHelper.IsEmpty() 改用 String.IsNullOrEmpty()，没了以前为了修 StyleBonus 没有翻译但自带颜色富文本问题结构导致犯大罪写的 Regex.Replace 检测是否有富文本，现在性能应该有大幅度的提升
+
 ## 1.4.1
 修复：
 - 修复了关于自制敌人的终端信息页面的部分兼容问题
