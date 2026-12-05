@@ -149,9 +149,10 @@ public static partial class LevelPatcher
             path: ["Page 2"]);
 
         intro.Localize<TextMeshProUGUI>(
-            "<color=red> " + tut.tutorial_introRed1 + "\n "
-            + tut.tutorial_introRed2 + "\n "
-            + tut.tutorial_introRed3 + "</color>",
+            "<color=red> {0}\n {1}\n {2}</color>".FormatWith(
+                tut.tutorial_introRed1,
+                tut.tutorial_introRed2,
+                tut.tutorial_introRed3),
             path: ["Page 2 NoFade"]);
 
         audio.Localize<TextMeshProUGUI>(tut.tutorial_audioCalibrationTitle,
@@ -194,15 +195,17 @@ public static partial class LevelPatcher
         );
 
         audioWarning.Localize<TextMeshProUGUI>(
-            "<color=red>" + tut.tutorial_audioCalibrationWarning1 + "</color>\n\n"
-            + tut.tutorial_audioCalibrationWarning2 + "\n\n"
-            + tut.tutorial_audioCalibrationWarning3,
+            "<color=red>{0}</color>\n\n{1}\n\n{2}".FormatWith(
+                tut.tutorial_audioCalibrationWarning1,
+                tut.tutorial_audioCalibrationWarning2,
+                tut.tutorial_audioCalibrationWarning3),
             path: ["Text (No Master)"]);
 
         audioWarning.Localize<TextMeshProUGUI>(
-            "<color=red>" + tut.tutorial_audioCalibrationSFXWarning1 + "</color>\n\n"
-            + tut.tutorial_audioCalibrationSFXWarning2 + "\n\n"
-            + tut.tutorial_audioCalibrationSFXWarning3,
+            "<color=red>{0}</color>\n\n{1}\n\n{2}".FormatWith(
+                tut.tutorial_audioCalibrationSFXWarning1,
+                tut.tutorial_audioCalibrationSFXWarning2,
+                tut.tutorial_audioCalibrationSFXWarning3),
             path: ["Text (No SFX)"]);
 
         audioWarning.Localize<TextMeshProUGUI>(tut.tutorial_audioCalibrationWarningPromptYes,
@@ -220,7 +223,7 @@ public static partial class LevelPatcher
         video.Localize<TextMeshProUGUI>(tut.tutorial_videoCalibrationPsxDescription,
             path: ["Text (2)"]);
 
-        mechanics.Localize<TextMeshProUGUI>("--" + frontend.difficulty_title + "--",
+        mechanics.Localize<TextMeshProUGUI>("--{0}--".FormatWith(frontend.difficulty_title),
             path: ["Title"]);
 
         mechanics.Localize<TextMeshProUGUI>(frontend.difficulty_easy,
@@ -238,7 +241,7 @@ public static partial class LevelPatcher
         mechanics.Localize<TextMeshProUGUI>(frontend.difficulty_lenient,
             path: ["Casual Hard", "Name"]);
 
-        mechanics.Localize<TextMeshProUGUI>(frontend.difficulty_standard + " <color=orange>*</color>",
+        mechanics.Localize<TextMeshProUGUI>("{0} <color=orange>*</color>".FormatWith(frontend.difficulty_standard),
             path: ["Standard", "Name"]);
 
         mechanics.Localize<TextMeshProUGUI>(frontend.difficulty_violent,
@@ -253,49 +256,54 @@ public static partial class LevelPatcher
         mechanics.Localize<TextMeshProUGUI>(frontend.difficulty_underConstruction,
             path: ["V1 Must Die", "Under Construction"]);
 
-        mechanics.Localize<TextMeshProUGUI>("--" + frontend.difficulty_harmless + "--",
+        mechanics.Localize<TextMeshProUGUI>("--{0}--".FormatWith(frontend.difficulty_harmless),
             path: ["Harmless Info", "Title (1)"]);
 
         mechanics.Localize<TextMeshProUGUI>(
-            frontend.difficulty_harmlessDescription1 + "\n\n"
-            + frontend.difficulty_harmlessDescription2 + "\n\n"
-            + "<color=green>" + frontend.difficulty_harmlessDescription3 + "</color>",
+            "{0}\n\n{1}\n\n<color=green>{2}</color>".FormatWith(
+                frontend.difficulty_harmlessDescription1,
+                frontend.difficulty_harmlessDescription2,
+                frontend.difficulty_harmlessDescription3),
             path: ["Harmless Info", "Text"]);
 
-        mechanics.Localize<TextMeshProUGUI>("--" + frontend.difficulty_lenient + "--",
+        mechanics.Localize<TextMeshProUGUI>("--{0}--".FormatWith(frontend.difficulty_lenient),
             path: ["Lenient Info", "Title (1)"]);
 
         mechanics.Localize<TextMeshProUGUI>(
-            frontend.difficulty_lenientDescription1 + "\n\n"
-            + frontend.difficulty_lenientDescription2 + "\n\n"
-            + "<color=yellow>" + frontend.difficulty_lenientDescription3 + "</color>",
+            "{0}\n\n{1}\n\n<color=yellow>{2}</color>".FormatWith(
+                frontend.difficulty_lenientDescription1,
+                frontend.difficulty_lenientDescription2,
+                frontend.difficulty_lenientDescription3),
             path: ["Lenient Info", "Text"]);
 
-        mechanics.Localize<TextMeshProUGUI>("--" + frontend.difficulty_standard + "--",
+        mechanics.Localize<TextMeshProUGUI>("--{0}--".FormatWith(frontend.difficulty_standard),
             path: ["Standard Info", "Title (1)"]);
 
         mechanics.Localize<TextMeshProUGUI>(
-            frontend.difficulty_standardDescription1 + "\n\n"
-            + frontend.difficulty_standardDescription2 + "\n\n"
-            + "<color=orange>" + frontend.difficulty_standardDescription3 + "</color>",
+            "{0}\n\n{1}\n\n<color=orange>{2}</color>".FormatWith(
+                frontend.difficulty_standardDescription1,
+                frontend.difficulty_standardDescription2,
+                frontend.difficulty_standardDescription3),
             path: ["Standard Info", "Text"]);
 
-        mechanics.Localize<TextMeshProUGUI>("--" + frontend.difficulty_violent + "--",
+        mechanics.Localize<TextMeshProUGUI>("--{0}--".FormatWith(frontend.difficulty_violent),
             path: ["Violent Info", "Title (1)"]);
 
         mechanics.Localize<TextMeshProUGUI>(
-            frontend.difficulty_violentDescription1 + "\n\n"
-            + frontend.difficulty_violentDescription2 + "\n\n"
-            + "<color=red>" + frontend.difficulty_violentDescription3 + "</color>",
+            "{0}\n\n{1}\n\n<color=red>{2}</color>".FormatWith(
+                frontend.difficulty_violentDescription1,
+                frontend.difficulty_violentDescription2,
+                frontend.difficulty_violentDescription3),
             path: ["Violent Info", "Text"]);
 
-        mechanics.Localize<TextMeshProUGUI>("--" + frontend.difficulty_brutal + "--",
+        mechanics.Localize<TextMeshProUGUI>("--{0}--".FormatWith(frontend.difficulty_brutal),
             path: ["Brutal Info", "Title (1)"]);
 
         mechanics.Localize<TextMeshProUGUI>(
-            "<color=white>" + frontend.difficulty_brutalDescription1 + "\n\n"
-            + frontend.difficulty_brutalDescription2 + "</color>\n\n"
-            + "<b>" + frontend.difficulty_brutalDescription3 + "</b>",
+            "<color=white>{0}\n\n{1}</color>\n\n<b>{2}</b>".FormatWith(
+                frontend.difficulty_brutalDescription1,
+                frontend.difficulty_brutalDescription2,
+                frontend.difficulty_brutalDescription3),
             path: ["Brutal Info", "Text"]);
 
         mechanics.Localize<TextMeshProUGUI>(frontend.difficulty_tweakReminder,
@@ -305,7 +313,9 @@ public static partial class LevelPatcher
         controller.SetActive(false);
 
         controller.Localize<TextMeshProUGUI>(
-            "! " + tut.tutorial_controllerCalibrationTitle + " !\n<size=16>" + tut.tutorial_controllerCalibrationSubtitle + "</size>",
+            "! {0} !\n<size=16>{1}</size>".FormatWith(
+                tut.tutorial_controllerCalibrationTitle,
+                tut.tutorial_controllerCalibrationSubtitle),
             path: ["Contents", "! Controller Detected !", "Text"]);
 
         controller.Localize<TextMeshProUGUI>(options.assists_autoAim,

@@ -81,7 +81,7 @@ public static class CyberGrind
         level.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.cyberGrind.cybergrind_total,
             path: ["FinishCanvas (1)", "Panel", "Total Points", "Text (1)"]);
 
-        level.Localize<TextMeshProUGUI>("+0" + "<color=orange>" + LanguageManager.CurrentLanguage.shop.shop_moneyCount + "</color>",
+        level.Localize<TextMeshProUGUI>("+0<color=orange>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.shop.shop_moneyCount),
             path: ["FinishCanvas (1)", "Panel", "Total Points", "Text"]);
 
         var connecting = LanguageManager.CurrentLanguage.cyberGrind.cybergrind_connectingToSteam;
@@ -265,7 +265,7 @@ public static class CyberGrind
         patterns.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.cyberGrind.cybergrind_patternsTitle,
             path: ["Patterns Window", "Title"]).AddWidthAndHeight(110f, 0f);
 
-        patterns.Localize<TextMeshProUGUI>("<color=red>" + LanguageManager.CurrentLanguage.cyberGrind.cybergrind_patternsWarning + "</color>",
+        patterns.Localize<TextMeshProUGUI>("<color=red>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.cyberGrind.cybergrind_patternsWarning),
             path: ["Patterns Window", "Panel", "Warning Text"]);
 
         patterns.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.cyberGrind.cybergrind_patternsLaunchExternalEditor,

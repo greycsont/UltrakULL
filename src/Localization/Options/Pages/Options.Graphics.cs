@@ -44,8 +44,11 @@ public static partial class Options
         graphicsContent.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.options.graphics_useFallbackShaders, path: ["Use Fallback Shaders (Requires Reload)", "Text"]);
 
         //-- PSX --
-        graphicsContent.Localize<TextMeshProUGUI>("-- {0} --".FormatWith(LanguageManager.CurrentLanguage.options.graphics_filters)
-            + "\n" + "<size=16>{0}</size>".FormatWith(LanguageManager.CurrentLanguage.options.graphics_filtersDescription), path: ["-- PSX --", "Text"]);
+        graphicsContent.Localize<TextMeshProUGUI>(
+            "-- {0} --\n<size=16>{1}</size>".FormatWith(
+                LanguageManager.CurrentLanguage.options.graphics_filters,
+                LanguageManager.CurrentLanguage.options.graphics_filtersDescription),
+            path: ["-- PSX --", "Text"]);
 
 
         graphicsContent.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.options.graphics_pixelisation, path: ["Downscaling", "Text"]);

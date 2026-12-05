@@ -53,8 +53,9 @@ public static class Shop
 
         //Sandbox Description
         shopPanel.Localize<TextMeshProUGUI>(
-            LanguageManager.CurrentLanguage.shop.shop_sandboxDescription1 + "\n\n"
-            + LanguageManager.CurrentLanguage.shop.shop_sandboxDescription2,
+            "{0}\n\n{1}".FormatWith(
+                LanguageManager.CurrentLanguage.shop.shop_sandboxDescription1,
+                LanguageManager.CurrentLanguage.shop.shop_sandboxDescription2),
             path: ["Sandbox", "Sandbox Panel", "Panel", "Text Inset", "Text"]);
 
         //Sandbox ENTER button
@@ -65,9 +66,10 @@ public static class Shop
         
         //CG enter description
         shopPanel.Localize<TextMeshProUGUI>(
-            LanguageManager.CurrentLanguage.shop.shop_cybergrindDescription1 + "\n\n"
-            + LanguageManager.CurrentLanguage.shop.shop_cybergrindDescription2 + "\n\n"
-            + LanguageManager.CurrentLanguage.shop.shop_cybergrindDescription3,
+            "{0}\n\n{1}\n\n{2}".FormatWith(
+                LanguageManager.CurrentLanguage.shop.shop_cybergrindDescription1,
+                LanguageManager.CurrentLanguage.shop.shop_cybergrindDescription2,
+                LanguageManager.CurrentLanguage.shop.shop_cybergrindDescription3),
             path: ["The Cyber Grind", "Cyber Grind Panel", "Panel", "Text Inset", "Text"]);
 
         shopPanel.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.shop.shop_cybergrindEnter, path: ["The Cyber Grind", "Cyber Grind Panel", "Panel", "Enter Button", "Text"]);
@@ -158,7 +160,7 @@ public static class Shop
         root.Localize<TextMeshProUGUI>(t.shop.shop_colorsPreset, path: [w.Window, "Color Screen", "Main Window", "Window", "Type Selection", "Preset Button", "Text"]);
         root.Localize<TextMeshProUGUI>(t.shop.shop_colorsCustom, path: [w.Window, "Color Screen", "Main Window", "Window", "Type Selection", "Custom Button", "Text"]);
         root.Localize<TextMeshProUGUI>(t.shop.shop_colorsDone, path: [w.Window, "Color Screen", "Main Window", "Window", "Done", "Text"]);
-        root.Localize<TextMeshProUGUI>(t.shop.shop_colorsCustomUnlockPrompt + " " + w.Title(t), path: [w.Window, "Color Screen", "Main Window", "Window", "Custom", "Locked", "Text"]);
+        root.Localize<TextMeshProUGUI>("{0} {1}".FormatWith(t.shop.shop_colorsCustomUnlockPrompt, w.Title(t)), path: [w.Window, "Color Screen", "Main Window", "Window", "Custom", "Locked", "Text"]);
     }
 
     private static void PatchArm(GameObject root)
