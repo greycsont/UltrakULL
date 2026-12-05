@@ -52,14 +52,12 @@ public static class FishingHUDPatch
                 _ => fish.fishName,
             };
 
-            __instance.fishCaughtText.Localize("<size=28>{0}</size> <color=orange>{1}</color>".FormatWith(fishing.fish_fishCaught, fishName))
-                .resizeTextForBestFit = true;
+            __instance.fishCaughtText.Localize("<size=70%>{0}</size> <color=orange>{1}</color>".FormatWith(fishing.fish_fishCaught, fishName));
 
             // Even though this should put in Start or whatever to indicate this does not change during gameplay
             //   but let us just keep this bs in here.
             __instance.fishSizeContainer.Localize<Text>(fishing.fish_size,
-                path: [])
-                .resizeTextForBestFit = true;
+                path: []);
         }
     }
 }
