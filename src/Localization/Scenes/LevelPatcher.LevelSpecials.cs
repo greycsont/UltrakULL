@@ -190,7 +190,8 @@ public static partial class LevelPatcher
     private static void PatchLevel8_4()
     {
         var canvas = GetObject("Canvas");
-        canvas.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.act3.act3_fraudFourth_heightMarkerTitle,
+        canvas.Localize<TextMeshProUGUI>(
+            string.Join("\n", LanguageManager.CurrentLanguage.act3.act3_fraudFourth_heightMarkerTitle.ToCharArray()),
             path: ["HeightMarkerParent", "HeightMarker", "Title"]);
 
         var intro = GetObject("Intro");
