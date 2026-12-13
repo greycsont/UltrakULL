@@ -47,9 +47,9 @@ public static class IntroTextPatch
         
         var localizedStatus = input switch
         {
-            "<color=red>ERROR</color>" => "<color=red>" + CurrentLanguage.tutorial.tutorial_calibrationError + "</color>",
-            "<color=green>OK</color>" => "<color=green>" + CurrentLanguage.tutorial.tutorial_calibrationOk + "</color>",
-            _ => input
+            "<color=red>ERROR</color>" => "<color=red>{0}</color>".FormatWith(CurrentLanguage.tutorial.tutorial_calibrationError),
+            "<color=green>OK</color>" => "<color=green>{0}</color>".FormatWith(CurrentLanguage.tutorial.tutorial_calibrationOk),
+            _ => null
         };
 
         return localizedStatus.Or(input);
