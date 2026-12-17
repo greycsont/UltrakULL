@@ -194,7 +194,7 @@ public static partial class LevelPatcher
             string.Join("\n", LanguageManager.CurrentLanguage.act3.act3_fraudFourth_heightMarkerTitle.ToCharArray()),
             path: ["HeightMarkerParent", "HeightMarker", "Title"]);
 
-        var intro = GetObject("Intro");
+        var intro = GetObject("The Intro");
         intro.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.act3.act3_fraudFourth_nope,
             path: ["3 - Upper Intro", "ElevatorSet", "Elevator", "InteractiveScreen", "Canvas", "Background", "1 (Nope)", "Text (TMP)"]);
     }
