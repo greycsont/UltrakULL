@@ -48,8 +48,8 @@ public static class LocalizationExtensions
     }
 
     // Finds a T component below parent by path, then localizes it.
-    public static T Localize<T>(this GameObject parent, string translation, string[] path, bool uppercase = false) where T : Component
-        => SceneObjects.FindComponent<T>(parent, path).Localize(translation, uppercase);
+    public static T Localize<T>(this GameObject parent, string translation, string[] path, bool uppercase = false, Action<T> apply = null) where T : Component
+        => SceneObjects.FindComponent<T>(parent, path).Localize(translation, uppercase, apply);
 
     public static T Localize<T>(this GameObject parent, Action<T> method, string[] path, bool uppercase = false) where T : Component
     {
