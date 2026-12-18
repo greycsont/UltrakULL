@@ -181,10 +181,12 @@ public static partial class LevelPatcher
     {
         var office = GetObject("Pre-Space", "Rooms", "10B - Night Street", "10B Nonstuff", "Office");
         office.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.act3.act3_fraudSecond_outOfOrder,
-            path: ["ElevatorSet (1)", "ElevatorStop", "InteractiveScreen", "Canvas", "Background", "Text (TMP)"]);
+            path: ["ElevatorSet (1)", "ElevatorStop", "InteractiveScreen", "Canvas", "Background", "Text (TMP)"]
+            apply: text => text.enableAutoSizing = true);
         
         office.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.act3.act3_fraudSecond_outOfOrder,
-            path: ["ElevatorSet (1)", "ElevatorStop (1)", "InteractiveScreen", "Canvas", "Background", "Text (TMP)"]);
+            path: ["ElevatorSet (1)", "ElevatorStop (1)", "InteractiveScreen", "Canvas", "Background", "Text (TMP)"]
+            apply: text => text.enableWordWrapping = true);
     }
 
     private static void PatchLevel8_4()
@@ -203,7 +205,8 @@ public static partial class LevelPatcher
     {
         var canvas = GetObject("Canvas");
         canvas.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.encore.encorePrelude_heatResistanceWarn, 
-            path: ["HurtScreen", "Heat Resistance", "Warning"]).enableWordWrapping = false;
+            path: ["HurtScreen", "Heat Resistance", "Warning"],
+            apply: text => text.enableWordWrapping = false);
 
         canvas.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.encore.encorePrelude_heatResistanceText, 
             path: ["HurtScreen", "Heat Resistance", "Flavor Text"]);
@@ -212,7 +215,8 @@ public static partial class LevelPatcher
             path: ["HurtScreen", "Heat Resistance", "Meter", "Label"]);
 
         canvas.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.encore.encorePrelude_heatResistanceRepaired, 
-            path: ["HurtScreen", "Heat Fixed", "Warning"]).enableWordWrapping = false;
+            path: ["HurtScreen", "Heat Fixed", "Warning"],
+            apply: text => text.enableWordWrapping = false);
 
         canvas.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.encore.encorePrelude_heatResistanceRepairedText, 
             path: ["HurtScreen", "Heat Fixed", "Flavor Text"]);
