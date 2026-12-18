@@ -9,8 +9,6 @@ namespace UltrakULL.json;
 public class JsonFormat
 {
     public Metadata metadata;
-    public Body body;
-
     public FrontEnd frontend;
     public Tutorial tutorial;
     public Rank ranks;
@@ -296,8 +294,6 @@ public class WashingStrings
 }
 public class CG
 {
-    [Obsolete]
-    public string cybergrind_currentWave;
     [DefaultValue("ENEMIES REMAINING")]
     public string cybergrind_enemiesRemaining;
 
@@ -613,9 +609,6 @@ public class CheatStrings
     public string cheats_categoryWeapons;
     [DefaultValue("ENEMIES")]
     public string cheats_categoryEnemies;
-    [DefaultValue("ITEMS")]
-    public string cheats_categoryItems;
-    [DefaultValue("VISUAL")]
     public string cheats_categoryVisual;
     [DefaultValue("SPECIAL")]
     public string cheats_categorySpecial;
@@ -2304,20 +2297,6 @@ public class VisualNovel
     public string visualnovel_conclusionResponseSecond3;
 }
 
-public class FontsMetadata
-{
-    [DefaultValue("VCR_OSD_MONO_TURKCE")]
-    public string MainFont = "";
-    [DefaultValue("EBGaramond-Regular")]
-    public string MuseumFont = "";
-    [DefaultValue("fsTahoma8pxv2")]
-    public string TerminalFont = "";
-    [DefaultValue("Bittypix Monospace")]
-    public string SecretTerminalFont = "";
-    [DefaultValue(false)]
-    public bool UseFallback = false;
-}
-
 public class Metadata
 {
     [DefaultValue("en-GB")]
@@ -2330,13 +2309,6 @@ public class Metadata
     public string langDisplayName;
     [DefaultValue(false)]
     public bool langRTL;
-    [DefaultValue("1.3.1")]
-    public string minimumModVersion;
-    [Description("Deprecated and I have no idea why it's hardcoded character f")]
-    public bool langHinduNumbers;
-    [DefaultValue(150)]
-    public int tmFontSize = 100;
-    public FontsMetadata fonts = new FontsMetadata();
 }
 
 public class IntermissionStrings
@@ -2565,12 +2537,6 @@ public class Rank
 
 }
 
-public class Body
-{
-    [DefaultValue("English translation. Effectively the same as the pre-existing English translation in the base game. Works with UltrakULL, but to be mainly used as a work template.")]
-    public string bodyName;
-}
-
 public class FrontEnd
 {
     //public string mainmenu_imageReplacement;
@@ -2594,11 +2560,6 @@ public class FrontEnd
     public string mainmenu_credits;
     [DefaultValue("QUIT")]
     public string mainmenu_quit;
-    [DefaultValue("MODS")]
-    public string mainmenu_mods;
-    [DefaultValue("RESTART")]
-    public string mainmenu_restart;
-
     [DefaultValue("WING MODULE (8)\nSTATUS CHECK...\n\nMATTER-ENERGY CONVERSION STORAGE SYSTEM: OK\nINSTANT PROPULSION SYSTEM: OK\nCONTINUOUS PROPULSION SYSTEM: OK\nAUTOMATIC BODY REORIENTATION SYSTEM: OK")]
     public string wingModule;
     [DefaultValue("ARM MODULE (FACTORY DEFAULT)\nSTATUS CHECK...\n\nINERTIA CORRECTION SYSTEM: OK\nCENTER-OF-GRAVITY AUTOBALANCER SYSTEM: OK")]
@@ -3019,10 +2980,6 @@ public class ShopStrings
 {
     [DefaultValue("Tip of the Day")]
     public string shop_tipofthedayTitle;
-    [DefaultValue("")]
-    public string shop_tipoftheday;
-    [DefaultValue("Menu")]
-    public string shop_menu;
     [DefaultValue("Weapons")]
     public string shop_weapons;
     [DefaultValue("Enemies")]
@@ -3062,9 +3019,6 @@ public class ShopStrings
     public string shop_cybergrindExitTitle;
     [DefaultValue("Exit The Cyber Grind")]
     public string shop_cybergrindExit;
-
-    [DefaultValue("Sandbox")]
-    public string shop_sandboxTitle;
     [DefaultValue("The <color=#FF4343>Sandbox</color> is an empty level that can be used for practicing.")]
     public string shop_sandboxDescription1;
     [DefaultValue("<color=#FF4343>Progress in the current mission will be lost</color>.")]
