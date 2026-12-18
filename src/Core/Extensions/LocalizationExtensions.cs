@@ -13,9 +13,9 @@ public static class LocalizationExtensions
 {
     internal static bool DebugMode;
 
-    // Localizes a TMP_Text / Text / OptionData target
+    // Localizes a f component target
     //   or returns it untouched when it (or the translation) is null/empty.
-    public static T Localize<T>(this T target, string translation, bool uppercase = false) where T : Component
+    public static T Localize<T>(this T target, string translation, bool uppercase = false, Action<T> apply = null) where T : Component
     {
         if (target == null)
             return target;
@@ -32,6 +32,8 @@ public static class LocalizationExtensions
                 scrollingText.message = translation.Or(scrollingText.message).ToUpperIf(uppercase);
                 break;
         }
+
+        apply?.Invoke(target);
 
         return target;
     }
