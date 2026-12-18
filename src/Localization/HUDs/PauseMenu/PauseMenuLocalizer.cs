@@ -8,7 +8,6 @@ using static UltrakULL.SceneObjects;
 
 namespace UltrakULL;
 
-[NonSenseNeedChange]
 // Fuck NameSpacing change the name of it
 public static class PauseMenuLocalizer
 {
