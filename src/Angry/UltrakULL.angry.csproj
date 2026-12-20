@@ -1,13 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <ULTRAKILLPath Condition="'$(ULTRAKILLPath)' == ''">E:\SteamLibrary\steamapps\common\ULTRAKILL</ULTRAKILLPath>
-    <ManagedDir>$(ULTRAKILLPath)\ULTRAKILL_Data\Managed</ManagedDir>
-    <DeployToGame Condition="'$(DeployToGame)' == ''">true</DeployToGame>
-    <GamePluginDir>$(ULTRAKILLPath)\BepInEx\plugins\UltrakULL</GamePluginDir>
-  </PropertyGroup>
-
-  <PropertyGroup>
     <TargetFramework>netstandard2.1</TargetFramework>
     <AssemblyName>UltrakULL.angry</AssemblyName>
     <RootNamespace>UltrakULL.Angry</RootNamespace>
@@ -90,8 +83,7 @@
     <Copy SourceFiles="$(TargetDir)UltrakULL.angry.dll" DestinationFolder="$(ProjectDir)..\..\bin\$(Configuration)\plugins\UltrakULL" />
   </Target>
 
-  <Target Name="DeployToGame" AfterTargets="Package"
-          Condition="'$(DeployToGame)' == 'true' AND Exists('$(ULTRAKILLPath)\BepInEx')">
+  <Target Name="DeployToGame" AfterTargets="Package">
     <Copy SourceFiles="$(TargetDir)UltrakULL.angry.dll" DestinationFolder="$(GamePluginDir)" />
     <Message Importance="high" Text="Deployed UltrakULL.angry.dll -> $(GamePluginDir)" />
   </Target>

@@ -1,10 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
-
-  <PropertyGroup>
-    <ULTRAKILLPath Condition="'$(ULTRAKILLPath)' == ''">E:\SteamLibrary\steamapps\common\ULTRAKILL</ULTRAKILLPath>
-    <ManagedDir>$(ULTRAKILLPath)\ULTRAKILL_Data\Managed</ManagedDir>
-    <BepInExCoreDir>$(ULTRAKILLPath)\BepInEx\core</BepInExCoreDir>
-  </PropertyGroup>
+<Project Sdk="Microsoft.NET.Sdk">
 
   <!-- Build settings -->
   <PropertyGroup>
@@ -100,29 +94,10 @@
   <!-- Package into a BepInEx-ready layout: <out>/plugins/UltrakULL + <out>/config/ultrakull.
        Copy/Move create their destination folders, so no MakeDir step is needed. -->
   <Target Name="Package" AfterTargets="Build">
-    <ItemGroup>
-      <_BundledLanguageFiles Include="$(ProjectDir)templates\languages\*.json"
-                             Exclude="$(ProjectDir)templates\languages\template.json" />
-      <_LanguageTemplate Include="$(ProjectDir)templates\languages\template.json" />
-      <_TemplateDocs Include="$(ProjectDir)templates\languages\TemplateChangelog.txt" />
-    </ItemGroup>
-
     <Copy SourceFiles="$(TargetDir)UltrakULL.dll;$(TargetDir)UltrakULL.API.dll" DestinationFolder="$(TargetDir)plugins\UltrakULL" />
-    <Copy SourceFiles="@(_BundledLanguageFiles)"
-          DestinationFiles="@(_BundledLanguageFiles->'$(TargetDir)config\ultrakull\languages\%(Filename)\language.json')" />
-    <Copy SourceFiles="@(_LanguageTemplate)"
-          DestinationFiles="@(_LanguageTemplate->'$(TargetDir)config\ultrakull\templates\language.json')" />
-    <Copy SourceFiles="@(_TemplateDocs)" DestinationFolder="$(TargetDir)config\ultrakull\templates" />
   </Target>
 
-  <!-- Copies the .dll and .pdb complied to (ULTRAKILLDIR)/BepInEx/plugins/UltrakULL -->
-  <PropertyGroup>
-    <DeployToGame Condition="'$(DeployToGame)' == ''">true</DeployToGame>
-    <GamePluginDir>$(ULTRAKILLPath)\BepInEx\plugins\UltrakULL</GamePluginDir>
-  </PropertyGroup>
-
-  <Target Name="DeployToGame" AfterTargets="Package"
-          Condition="'$(DeployToGame)' == 'true' AND Exists('$(ULTRAKILLPath)\BepInEx')">
+  <Target Name="DeployToGame" AfterTargets="Package">
           
     <Copy SourceFiles="$(TargetDir)plugins\UltrakULL\UltrakULL.dll;$(TargetDir)plugins\UltrakULL\UltrakULL.API.dll" DestinationFolder="$(GamePluginDir)" />
     <Copy Condition="Exists('$(TargetDir)UltrakULL.pdb')"

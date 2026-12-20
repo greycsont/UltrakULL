@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <ULTRAKILLPath>E:\SteamLibrary\steamapps\common\ULTRAKILL</ULTRAKILLPath>
+    <ManagedDir>$(ULTRAKILLPath)\ULTRAKILL_Data\Managed</ManagedDir>
+    <GamePluginDir>$(ULTRAKILLPath)\BepInEx\plugins\UltrakULL\plugins\UltrakULL_Apodidae_Remix</GamePluginDir>
+  </PropertyGroup>
+</Project>
