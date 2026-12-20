@@ -121,9 +121,10 @@ class IntermissionStrings
             LanguageManager.CurrentLanguage.intermission.act2_intermission_third1 + " ▼}" + LanguageManager.CurrentLanguage.intermission.act2_intermission_third2
             + " ▼\n\n"
 
-            + LanguageManager.CurrentLanguage.intermission.act2_intermission_third3 + " ▼" + LanguageManager.CurrentLanguage.intermission.act2_intermission_third4
-            + " ▼\n\n"
-
+            + LanguageManager.CurrentLanguage.intermission.act2_intermission_third3 
+            + " ▼\n\n" 
+            
+            + LanguageManager.CurrentLanguage.intermission.act2_intermission_third4 + " ▼"
             + LanguageManager.CurrentLanguage.intermission.act2_intermission_third5 + " ▼" + LanguageManager.CurrentLanguage.intermission.act2_intermission_third6 + " ▼"
             + LanguageManager.CurrentLanguage.intermission.act2_intermission_third7 + " ▼\n\n"
 
@@ -131,19 +132,19 @@ class IntermissionStrings
             LanguageManager.CurrentLanguage.intermission.act2_intermission_third10 + "▼";
 
         this.act2IntermissionFourth =
-        LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth1 + " ▼" + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth2
-        + " ▼\n\n"
-        + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth3 + " ▼" + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth4
+            LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth1 + " ▼" + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth2
+            + " ▼\n\n"
+            + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth3 + " ▼" + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth4
 
-        + " ▼\n\n" + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth5 + " ▼\n\n"
+            + " ▼\n\n" + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth5 + " ▼\n\n"
 
-        + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth6 + " ▼" + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth7 + " ▼"
-        + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth8 + " \n\n"
+            + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth6 + " ▼" + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth7 + " ▼"
+            + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth8 + " \n\n"
 
-        + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth9 + " ▼" + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth10 + " ▼"
-        + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth11 + " ▼" + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth12 + " ▼\n\n"
+            + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth9 + " ▼" + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth10 + " ▼"
+            + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth11 + " ▼" + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth12 + " ▼\n\n"
 
-        + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth13 + " ▼";
+            + LanguageManager.CurrentLanguage.intermission.act2_intermission_fourth13 + " ▼";
 
         this.act2IntermissionFifth =
             LanguageManager.CurrentLanguage.intermission.act2_intermission_fifth1 + " ▼\n\n"
