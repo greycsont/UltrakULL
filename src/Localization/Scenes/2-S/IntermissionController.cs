@@ -25,15 +25,11 @@ public static class LocalizeIntermission
         ___txt.verticalOverflow = VerticalWrapMode.Overflow;
         ___fullString = ___txt.text;
         ___txt.text = "";
-
-        IntermissionStrings intStrings = new IntermissionStrings();
-        ___fullString = intStrings.GetIntermissionString(___fullString);
+        ___fullString = IntermissionStrings.GetIntermissionString(___fullString);
         ___txt.text = ___fullString;
 
         if (GetCurrentSceneName() == "Level 2-S")
         {
-            string openingTag = "<color=grey>";
-            string closingTag = "</color>";
             string mirageName = Regex.Replace(___preText, @"<[^>]*>", "");
 
             switch (mirageName)
