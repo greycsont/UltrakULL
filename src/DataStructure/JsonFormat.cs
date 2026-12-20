@@ -4176,6 +4176,7 @@ public class Option
     public string hud_alwaysOnTop;
     [DefaultValue("CHEAT & SANDBOX ICONS")]
     public string hud_icons;
+    [DefaultValue("DEFAULT")]
     public string hud_iconsDefault;
     [DefaultValue("REDUCE HUD MOTION")]
     public string hud_reduceHudMotion;
