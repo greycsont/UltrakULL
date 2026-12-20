@@ -20,8 +20,8 @@ public static partial class Options
         //HUD options
         GameObject hudContent = FindDescendant(optionsMenu, "Scroll Rect", "Contents");
 
-        //--GENERAL--
-        hudContent.transform.GetChild(0).gameObject.Localize<TextMeshProUGUI>("--{0}--".FormatWith(LanguageManager.CurrentLanguage.options.category_general), path: ["Text"]);
+        //-- GENERAL --
+        hudContent.transform.GetChild(0).gameObject.Localize<TextMeshProUGUI>("-- {0} --".FormatWith(LanguageManager.CurrentLanguage.options.category_general), path: ["Text"]);
 
         hudContent.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.options.hud_type, path: ["HUD Type", "Text"]);
 
@@ -51,11 +51,11 @@ public static partial class Options
         TMP_Dropdown iconsDropdown = iconsObject.GetComponentInChildren<TMP_Dropdown>();
         List<TMP_Dropdown.OptionData> iconsDropdownListText = iconsDropdown.options;
 
-        iconsDropdownListText[0].Localize(LanguageManager.CurrentLanguage.sandbox.sandbox_shop_default);
+        iconsDropdownListText[0].Localize(LanguageManager.CurrentLanguage.options.hud_iconsDefault);
         iconsDropdownListText[1].Localize(LanguageManager.CurrentLanguage.sandbox.sandbox_shop_pitr);
 
         //-- ELEMENTS --
-        hudContent.Localize<TextMeshProUGUI>("--{0}--".FormatWith(LanguageManager.CurrentLanguage.options.hud_hudElements), path: ["-- Elements --", "Text"]);
+        hudContent.Localize<TextMeshProUGUI>("-- {0} --".FormatWith(LanguageManager.CurrentLanguage.options.hud_hudElements), path: ["-- Elements --", "Text"]);
 
         hudContent.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.options.hud_weaponIcon, path: ["Weapon Icon", "Text"]);
 
