@@ -181,11 +181,11 @@ public static partial class LevelPatcher
     {
         var office = GetObject("Pre-Space", "Rooms", "10B - Night Street", "10B Nonstuff", "Office");
         office.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.act3.act3_fraudSecond_outOfOrder,
-            path: ["ElevatorSet (1)", "ElevatorStop", "InteractiveScreen", "Canvas", "Background", "Text (TMP)"]
+            path: ["ElevatorSet (1)", "ElevatorStop", "InteractiveScreen", "Canvas", "Background", "Text (TMP)"],
             apply: text => text.enableAutoSizing = true);
         
         office.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.act3.act3_fraudSecond_outOfOrder,
-            path: ["ElevatorSet (1)", "ElevatorStop (1)", "InteractiveScreen", "Canvas", "Background", "Text (TMP)"]
+            path: ["ElevatorSet (1)", "ElevatorStop (1)", "InteractiveScreen", "Canvas", "Background", "Text (TMP)"],
             apply: text => text.enableWordWrapping = true);
     }
 
