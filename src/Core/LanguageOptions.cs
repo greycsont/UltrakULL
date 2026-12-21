@@ -13,12 +13,13 @@ namespace UltrakULL;
 public static class LanguageOptions
 {
     public static SettingsButtonEvent openLanguageFolderSettingsButtonEvent;
+    public static SettingsItem languageItem;
     public static SettingsCategory languageSettingsCategory;
 
     public static void Initialize()
     {
         // The language dropdown with it's options
-        var languageItem = ScriptableObject.CreateInstance<SettingsItem>();
+        languageItem = ScriptableObject.CreateInstance<SettingsItem>();
         languageItem.label = "CURRENT LANGUAGE";
         languageItem.itemType = SettingsItemType.Dropdown;
         languageItem.dropdownType = SettingsDropdownType.List;
