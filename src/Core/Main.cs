@@ -119,9 +119,6 @@ public class MainPatch : BaseUnityPlugin
 		Logging.Warn("--- Loading shared font assets ---");
 		FontManager.LoadFonts();
 
-        Logging.Warn("--- Creating Scriptable Object for Settings ---");
-        LanguageOptions.Initialize();
-
 		// Register listeners before selecting the initial language so every subsystem receives it.
 		Logging.Warn("--- Registering language-change handlers ---");
 		FontManager.Initialize();
@@ -131,6 +128,9 @@ public class MainPatch : BaseUnityPlugin
 
 		Logging.Warn("--- Loading languages and selecting the active language ---");
 		LanguageManager.InitializeManager(InternalVersion);
+
+        Logging.Warn("--- Creating Scriptable Object for Settings ---");
+        LanguageOptions.Initialize();
 
 		Logging.Warn("--- Installing game hooks ---");
 		LoadPatches();
