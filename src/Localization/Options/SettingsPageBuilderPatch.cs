@@ -1,5 +1,7 @@
 using HarmonyLib;
 using System;
+using SettingsMenu.Components;
+using SettingsMenu.Models;
 using UnityEngine;
 using TMPro;
 using UltrakULL.json;
@@ -7,11 +9,18 @@ using UltrakULL.json;
 namespace UltrakULL.Harmony_Patches;
 
 
-[HarmonyPatch(typeof(SettingsMenu.Components.SettingsPageBuilder))]
+[HarmonyPatch(typeof(SettingsPageBuilder))]
 public static class SettingsPageBuilderPatch
 {
-    [HarmonyPatch(nameof(SettingsMenu.Components.SettingsPageBuilder.BuildPage)), HarmonyPostfix]
-    public static void BuildPagePostfix(SettingsMenu.Components.SettingsPageBuilder __instance) 
+    [HarmonyPatch(nameof(SettingsPageBuilder.BuildPage))] [HarmonyPrefix]
+    public static void BuildPagePrefix(SettingsPageBuilder __instance)
+    { 
+    }
+
+
+
+    [HarmonyPatch(nameof(SettingsPageBuilder.BuildPage)), HarmonyPostfix]
+    public static void BuildPagePostfix(SettingsPageBuilder __instance)
     {
         if (LanguageManager.IsEnglish)
             return;

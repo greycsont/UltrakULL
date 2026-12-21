@@ -185,8 +185,6 @@ public static class LanguageManager
     private static void RefreshLiveUI()
     {
         MainPatch.Instance.RefreshCurrentScene();
-
-        LanguageOptions.RefreshText();
     }
 
     public static bool ReloadLanguages()
