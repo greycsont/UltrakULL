@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using System.Linq;
 using System.Reflection;
 using BepInEx.Logging;
 using Newtonsoft.Json;
@@ -192,5 +193,12 @@ public static class LanguageManager
         var previewsLang = Current;
 
         return false;
+    }
+
+    public static string[] GetAllLanguagesDisplayName()
+    {
+        return allLanguages.Values
+            .Select(language => language.DisplayName)
+            .ToArray();
     }
 }
