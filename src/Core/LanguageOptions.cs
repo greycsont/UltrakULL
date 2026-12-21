@@ -12,8 +12,8 @@ namespace UltrakULL;
 
 public static class LanguageOptions
 {
+    public static SettingsButtonEvent openLanguageFolderSettingsButtonEvent;
     public static SettingsCategory languageSettingsCategory;
-    public static UnityEvent openLanguageFolderEvent = new();
 
     public static void Initialize()
     {
@@ -41,8 +41,14 @@ public static class LanguageOptions
         languageSettingsCategory = ScriptableObject.CreateInstance<SettingsCategory>();
         languageSettingsCategory.title = options.language_languages;
         languageSettingsCategory.items = new List<SettingsItem> { languageItem, folderItem };
-
+        
+        var openLanguageFolderEvent = new UnityEvent();
         openLanguageFolderEvent.AddListener(() => Application.OpenURL(ConfigPaths.LanguagesDirectory));
+        openLanguageFolderSettingsButtonEvent = new SettingsButtonEvent
+        {
+            buttonItem = folderItem,
+            onClickEvent = openLanguageFolderEvent
+        };
     }
 
 }
