@@ -17,11 +17,9 @@ public static class LanguageOptions
 
     public static void Initialize()
     {
-        var options = LanguageManager.CurrentLanguage.options;
-
         // The language dropdown with it's options
         var languageItem = ScriptableObject.CreateInstance<SettingsItem>();
-        languageItem.label = options.language_title;
+        languageItem.label = "CURRENT LANGUAGE";
         languageItem.itemType = SettingsItemType.Dropdown;
         languageItem.dropdownType = SettingsDropdownType.List;
         languageItem.dropdownList = LanguageManager.allLanguages.Values
@@ -32,14 +30,14 @@ public static class LanguageOptions
 
         // The button to open the language folder
         var folderItem = ScriptableObject.CreateInstance<SettingsItem>();
-        folderItem.label = options.language_openLanguageFolder;
+        folderItem.label = "LANGUAGE FOLDER";
         folderItem.itemType = SettingsItemType.Button;
-        folderItem.buttonLabel = options.language_openLanguageFolder;
+        folderItem.buttonLabel = "OPEN";
         folderItem.noResetButton = true;
 
         // The fucking category
         languageSettingsCategory = ScriptableObject.CreateInstance<SettingsCategory>();
-        languageSettingsCategory.title = options.language_languages;
+        languageSettingsCategory.title = "LANGUAGE";
         languageSettingsCategory.items = new List<SettingsItem> { languageItem, folderItem };
         
         var openLanguageFolderEvent = new UnityEvent();
