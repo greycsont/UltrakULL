@@ -23,9 +23,7 @@ public static class LanguageOptions
         languageItem.label = "CURRENT LANGUAGE";
         languageItem.itemType = SettingsItemType.Dropdown;
         languageItem.dropdownType = SettingsDropdownType.List;
-        languageItem.dropdownList = LanguageManager.allLanguages.Values
-            .Select(language => language.DisplayName)
-            .ToArray();
+        languageItem.dropdownList = LanguageManager.GetAllLanguagesDisplayName();
         languageItem.valueType = SettingsMenu.Models.ValueType.Int;
         languageItem.noResetButton = true;
 
