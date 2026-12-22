@@ -51,18 +51,6 @@ public static class UILayoutOverride
         return text;
     }
 
-    public static void AdjustOptionTextPosition()
-    {
-        var canvas = GetInactiveRootObject("Canvas");
-        var optionsMenu = FindDescendant(canvas, "OptionsMenu");
-        var optionTitle = FindDescendant(optionsMenu, "Text")?.GetComponent<RectTransform>();
-
-        if (!optionTitle)
-            return;
-
-        optionTitle.localPosition = new Vector3(optionTitle.localPosition.x, 360f, optionTitle.localPosition.z);
-    }
-
     public static void RemoveWordWrap(this TMP_Text text)
     {
         if (text == null)

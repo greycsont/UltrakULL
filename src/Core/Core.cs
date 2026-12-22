@@ -41,8 +41,6 @@ public static class Core
             }
             default:
             {
-                if (sceneEntry)
-                    UILayoutOverride.AdjustOptionTextPosition();
                 if (LanguageManager.IsEnglish)
                 {
                     Logging.Warn("Current language is English, not patching.");
