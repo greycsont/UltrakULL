@@ -201,4 +201,10 @@ public static class LanguageManager
             .Select(language => language.DisplayName)
             .ToArray();
     }
+
+    public static string[] GetAllLanguagesId()
+    {
+        return allLanguages.Keys
+            .ToArray();
+    }
 }
