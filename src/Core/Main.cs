@@ -127,7 +127,7 @@ public class MainPatch : BaseUnityPlugin
 		UILayoutOverride.Initialize();
 
 		Logging.Warn("--- Loading languages and selecting the active language ---");
-		LanguageManager.InitializeManager(InternalVersion);
+		LanguageManager.InitializeManager();
 
         Logging.Warn("--- Creating Scriptable Object for Settings ---");
         LanguageOptions.Initialize();

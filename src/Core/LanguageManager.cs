@@ -49,10 +49,10 @@ public static class LanguageManager
         public static bool IsAngryTranslationLoaded => CurrentTextLanguage?.IsAngryTranslationLoaded ?? false;
 	#endregion
 
-	public static void InitializeManager(string modVersion)
+	public static void InitializeManager()
     {
         LoadSubtitledSourcesConfig();
-        LoadLanguages(modVersion);
+        LoadLanguages();
         SelectLastLanguage();
 
         void SelectLastLanguage()
@@ -73,7 +73,7 @@ public static class LanguageManager
         }   
     }
 
-    public static void LoadLanguagesInDirectory(string modVersion, string path)
+    public static void LoadLanguagesInDirectory(string path)
     {
         if (!Directory.Exists(path))
             return;
@@ -83,10 +83,10 @@ public static class LanguageManager
                      path,
                      "language.json",
                      SearchOption.AllDirectories))
-            LoadLanguageFile(modVersion, file, Path.GetDirectoryName(file));
+            LoadLanguageFile(file, Path.GetDirectoryName(file));
     }
 
-    public static void LoadLanguages(string modVersion)
+    public static void LoadLanguages()
     {
         Logging.Message("Loading language files stored locally on disk...");
 
@@ -102,7 +102,7 @@ public static class LanguageManager
             },
         }, packageFolder: null));
 
-        LoadLanguagesInDirectory(modVersion, ConfigPaths.LanguagesDirectory);
+        LoadLanguagesInDirectory(ConfigPaths.LanguagesDirectory);
 
         // Compatibility with releases that stored <language>.json directly in config/ultrakull.
         if (!Directory.Exists(ConfigPaths.RootDirectory))
@@ -111,10 +111,10 @@ public static class LanguageManager
                      ConfigPaths.RootDirectory,
                      "*.json",
                      SearchOption.TopDirectoryOnly))
-            LoadLanguageFile(modVersion, file, packageFolder: null);
+            LoadLanguageFile(file, packageFolder: null);
     }
 
-    private static void LoadLanguageFile(string modVersion, string file, string packageFolder)
+    private static void LoadLanguageFile(string file, string packageFolder)
     {
         Logging.Info($"Trying to load \"{file}\"");
         if (!TryLoad(file, out JsonFormat lang)
