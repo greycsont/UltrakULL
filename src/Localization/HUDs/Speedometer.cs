@@ -1,4 +1,4 @@
-﻿using HarmonyLib;
+using HarmonyLib;
 using System;
 using System.Globalization;
 using TMPro;
@@ -13,6 +13,9 @@ public static class SpeedometerPatch
     [HarmonyPatch(nameof(Speedometer.FixedUpdate))] [HarmonyPrefix]
     public static bool FixedUpdate_Prefix(TimeSince ___lastUpdate, bool ___classicVersion, TextMeshProUGUI ___textMesh, int ___type)
     {
+        if (LanguageManager.IsEnglish)
+            return true;
+
         float num = 0f;
         string arg = "";
         if(!___classicVersion)

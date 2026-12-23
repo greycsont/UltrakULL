@@ -35,7 +35,7 @@ public static class SubtitledAudioSourcesReplacer
                         target.GetComponentInChildren<AudioSource>(),
                         Combine(SpeechFolder, objectReference.AudioPath)));
                 
-                if (subtitledAudioSource != null)
+                if (!LanguageManager.IsEnglish && subtitledAudioSource != null)
                 {
                     var subtitleData = objectReference.ToSubtitleData();
 

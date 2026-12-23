@@ -26,6 +26,9 @@ public static class NailgunPatch
     [HarmonyPatch(nameof(Nailgun.Start))] [HarmonyPostfix]
     public static void StartPostfix(Nailgun __instance)
     {
+        if (LanguageManager.IsEnglish)
+            return;
+
         var rechargeText = __instance.rechargingOverlay?.GetComponentInChildren<TMP_Text>(true);
 
         if (rechargeText != null)
@@ -41,6 +44,9 @@ public static class NailgunPatch
     [HarmonyPatch(nameof(Nailgun.UpdateZapHud))] [HarmonyPostfix]
     public static void Za(Nailgun __instance)
     {
+        if (LanguageManager.IsEnglish)
+            return;
+
         var nailgun = __instance;
         var language = LanguageManager.CurrentTextLanguage.Json.weapon;
 

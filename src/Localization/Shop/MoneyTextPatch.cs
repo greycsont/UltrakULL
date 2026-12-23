@@ -16,6 +16,9 @@ public static class MoneyTextPatch
     [HarmonyPatch(nameof(MoneyText.DivideMoney))] [HarmonyPostfix]
     public static void DivideMoneyPatch(int dosh, ref string __result)
     {
+        if (LanguageManager.IsEnglish)
+            return;
+
         if (dosh > 1000000000)
             __result = LanguageManager.CurrentLanguage.shop.shop_lotsOfMoney;
     }
@@ -28,6 +31,9 @@ public static class MoneyTextPatch
     [HarmonyPatch(nameof(MoneyText.UpdateMoney))] [HarmonyPostfix]
     public static void UpdateMoneyPostfix(MoneyText __instance)
     {
+        if (LanguageManager.IsEnglish)
+            return;
+
         __instance.text.text = 
             MoneyText.DivideMoney(GameProgressSaver.GetMoney()) 
             + " <color=#FF4343>" + LanguageManager.CurrentLanguage.shop.shop_moneyCount + "</color>";

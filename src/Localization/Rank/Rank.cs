@@ -1,4 +1,4 @@
-﻿using HarmonyLib;
+using HarmonyLib;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -17,6 +17,9 @@ public static class FinalRank_SetRankPatch
 	[HarmonyPrefix]
 	public static void Patch(FinalRank __instance, ref string rank)
 	{
+		if (LanguageManager.IsEnglish)
+			return;
+
 		try
 		{
 			if (!enablepatchSetRank) { return; }
@@ -75,6 +78,9 @@ public static class StatsManager_GetRanksPatch
 	[HarmonyPostfix]
 	public static void Patch(FinalRank __instance, ref string __result, int[] ranksToCheck, float value, bool reverse, bool addToRankScore = false)
 	{
+		if (LanguageManager.IsEnglish)
+			return;
+
 		try
 		{
 			string rank = __result;
@@ -135,6 +141,9 @@ public static class LevelSelectPanel_CheckScorePatch
 	[HarmonyPostfix]
 	public static void Postfix(LevelSelectPanel __instance)
 	{
+		if (LanguageManager.IsEnglish)
+			return;
+
 		try
 		{
 			TextMeshProUGUI componentInChildren = __instance.transform.Find("Stats").Find("Rank").GetComponentInChildren<TextMeshProUGUI>();

@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using HarmonyLib;
 using UnityEngine;
@@ -88,6 +88,9 @@ public static class Level7SecretPatch
     [HarmonyPatch("Start"), HarmonyPostfix]
     public static void Start_Postfix(BloodCheckerManager __instance, Dictionary<GameObject, List<BloodAbsorber>> ___rooms, GameObject ___pondToDoEntry)
     {
+        if (LanguageManager.IsEnglish)
+            return;
+
         //Patching Checklist names here
         try
         {
@@ -130,6 +133,9 @@ public static class Level7SecretPatch
     [HarmonyPatch("UpdateDisplay"), HarmonyPostfix]
     public static void UpdateDisplayPostfix(BloodCheckerManager __instance, BloodAbsorber bA)
     {
+        if (LanguageManager.IsEnglish)
+            return;
+
         try
         {
             __instance.toDoText.text = LanguageManager.CurrentLanguage.washing.wash_ToDo;

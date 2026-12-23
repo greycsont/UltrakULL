@@ -1,4 +1,4 @@
-﻿using HarmonyLib;
+using HarmonyLib;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -15,6 +15,9 @@ public static class RankHelperPatch
 	[HarmonyPostfix]
 	public static void Patch(ref string __result, int rank)
 	{
+		if (LanguageManager.IsEnglish)
+			return;
+
 		// string __result;
 #if DEBUG
 		Logging.Info("[DEBUG] RankHelper::GetRankLetter -> CALLED");

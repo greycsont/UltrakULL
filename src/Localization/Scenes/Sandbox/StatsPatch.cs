@@ -12,6 +12,9 @@ public static class StatsPatchclass
     [HarmonyPostfix]
     public static void StatsPostfix(StatsDisplay __instance, TMP_Text ___textContent)
     {
+        if (LanguageManager.IsEnglish)
+            return;
+
         if (SteamController.Instance == null)
         {
             return;

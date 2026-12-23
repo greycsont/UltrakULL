@@ -16,6 +16,9 @@ public class LocalizeControlSections
     [HarmonyPatch(nameof(ControlsOptions.Rebuild))] [HarmonyPostfix]
     public static void controlSectionsPatch_Postfix(ControlsOptions __instance)
     {
+        if (LanguageManager.IsEnglish)
+            return;
+
         foreach(GameObject section in __instance.rebindUIObjects)
         {
             if (section.name != "Control Section Template(Clone)") continue;
@@ -46,6 +49,9 @@ public class ControlBindNames
     [HarmonyPatch(nameof(ControlsOptionsKey.OnEnable))] [HarmonyPostfix]
     public static void controlBindNamesPatch_Postfix(ControlsOptionsKey __instance)
     {
+        if (LanguageManager.IsEnglish)
+            return;
+
         __instance.actionText.Localize(getActionName(__instance.actionText.text));
     }
 
@@ -90,6 +96,9 @@ public static class BoundMultipleTimes
     [HarmonyPostfix]
     public static string GenerateTooltip_Postfix(string __result, InputAction action, InputBinding binding, InputBinding[] conflicts)
     {
+        if (LanguageManager.IsEnglish)
+            return __result;
+
         string str = action.GetBindingDisplayStringWithoutOverride(binding, InputBinding.DisplayStringOptions.DontIncludeInteractions).ToUpper();
         string str2 = "<color=red>" + str + " " + LanguageManager.CurrentLanguage.options.controls_boundMultiple + ":";
         HashSet<string> hashSet = new HashSet<string>();
