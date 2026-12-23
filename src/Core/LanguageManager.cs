@@ -42,7 +42,7 @@ public static class LanguageManager
 
 	#region Helper Properties
 		public static bool IsEnglish => CurrentTextLanguage?.IsEnglish ?? true;
-		public static bool IsRightToLeft => CurrentTextLanguage.IsRightToLeft;
+		public static bool IsRightToLeft => CurrentTextLanguage?.IsRightToLeft ?? false;
         public static bool IsAngryTranslationLoaded => CurrentTextLanguage?.IsAngryTranslationLoaded ?? false;
 	#endregion
 
@@ -86,6 +86,18 @@ public static class LanguageManager
     public static void LoadLanguages(string modVersion)
     {
         Logging.Message("Loading language files stored locally on disk...");
+
+
+        // Add a english setting to the page, aka default language
+        allLanguages.Add(new Lang(new JsonFormat
+        {
+            metadata = new Metadata
+            {
+                langName = "en-GB",
+                langDisplayName = "English",
+                langRTL = false,
+            },
+        }, packageFolder: null));
 
         LoadLanguagesInDirectory(modVersion, ConfigPaths.LanguagesDirectory);
 
@@ -154,14 +166,15 @@ public static class LanguageManager
             Logging.Warn("No language found at index " + index);
             return false;
         }
-        Lang lang = allLanguages[index];
-        if (lang == CurrentTextLanguage)
+
+        var lang = allLanguages[index];
+        if (CurrentTextLanguageIndex == index)
         {
             Logging.Warn("Tried to switch language to " + lang.Name + " but it was already set as that!");
             return false;
         }
 
-        Lang previous = CurrentTextLanguage;
+        var previous = CurrentTextLanguage;
         CurrentTextLanguageIndex = index;
         Logging.Message("Setting language to " + lang.Name);
 
