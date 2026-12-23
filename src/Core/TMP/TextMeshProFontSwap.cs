@@ -55,7 +55,7 @@ public static class TextMeshProFontSwap
 
     public static void Apply(TMP_Text text)
     {
-        var lang = LanguageManager.Current;
+        var lang = LanguageManager.CurrentTextLang;
         if (LanguageManager.IsEnglish
             || lang == null
             || lang.UseFontFallback
@@ -104,11 +104,11 @@ public static class TextMeshProFontSwap
         var fontAsset = fontName switch
         {
             "VCR_OSD_MONO_1" or "VCR_OSD_MONO_UI" or "vcr-osd-replayed"
-                => LanguageManager.Current?.MainFontAsset,
+                => LanguageManager.CurrentTextLang?.MainFontAsset,
             "fs-tahoma-8px SDF" or "fs-tahoma-8px-v2 SDF"
-                => LanguageManager.Current?.TerminalAsset,
-            "MeseumFont" => LanguageManager.Current?.MuseumAsset,
-            "Bittypix Monospace SDF" => LanguageManager.Current?.SecretTerminalAsset,
+                => LanguageManager.CurrentTextLang?.TerminalAsset,
+            "MeseumFont" => LanguageManager.CurrentTextLang?.MuseumAsset,
+            "Bittypix Monospace SDF" => LanguageManager.CurrentTextLang?.SecretTerminalAsset,
             _ => null,
         };
 

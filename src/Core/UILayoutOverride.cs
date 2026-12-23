@@ -16,7 +16,7 @@ public static class UILayoutOverride
 
     public static void Initialize()
     {
-        LanguageManager.OnLanguageChanged += _ => Load(LanguageManager.Current?.Layout);
+        LanguageManager.OnLanguageChanged += _ => Load(LanguageManager.CurrentTextLang?.Layout);
     }
 
     // Called once per scene load to re-populate the table from the active language's layout.json.

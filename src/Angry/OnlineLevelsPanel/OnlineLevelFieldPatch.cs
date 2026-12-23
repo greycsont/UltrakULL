@@ -17,7 +17,7 @@ public static class OnlineLevelFieldPatch
         if (!LanguageManager.IsAngryTranslationLoaded) return;
         if (!__instance.inited) return;
 
-        var onlineLevel = LanguageManager.Current.angry.angryUi.onlineLevel;
+        var onlineLevel = LanguageManager.CurrentTextLang.angry.angryUi.onlineLevel;
 
         __instance.currentUi.changelog.GetComponentInChildren<Text>(true).Localize(onlineLevel.changelog);
         __instance.currentUi.update.GetComponentInChildren<Text>(true).Localize(onlineLevel.update);
@@ -31,8 +31,8 @@ public static class OnlineLevelFieldPatch
         if (!LanguageManager.IsAngryTranslationLoaded) return;
         if (__instance.currentUi == null) return;
 
-        var onlineLevel = LanguageManager.Current.angry.angryUi.onlineLevel;
-        var status = LanguageManager.Current.angry.angryUi.bundleStatus;
+        var onlineLevel = LanguageManager.CurrentTextLang.angry.angryUi.onlineLevel;
+        var status = LanguageManager.CurrentTextLang.angry.angryUi.bundleStatus;
 
         var t = __instance.currentUi.infoText.text;
         t = t.Replace("<color=red>(OUTDATED/LOCKED)</color>", $"<color=red>{onlineLevel.outdateAndLocked}</color>");
@@ -48,7 +48,7 @@ public static class OnlineLevelFieldPatch
         if (LanguageManager.IsEnglish) return;
         if (!LanguageManager.IsAngryTranslationLoaded) return;
 
-        var status = LanguageManager.Current.angry.angryUi.bundleStatus;
+        var status = LanguageManager.CurrentTextLang.angry.angryUi.bundleStatus;
 
         __result = __result switch
         {

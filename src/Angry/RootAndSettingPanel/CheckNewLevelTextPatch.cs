@@ -25,6 +25,6 @@ public static class LocalizeNewLevel
     public static void LocalizeNewLevelLine()
     {
         AngryUtil.LocalizeNotifierHeader(ConfigManager.newLevelNotifier,
-            "<color=#00FF00>", "New level: ", LanguageManager.Current.angry.angryUi.rootPanel.newLevelNotifier);
+            "<color=#00FF00>", "New level: ", LanguageManager.CurrentTextLang.angry.angryUi.rootPanel.newLevelNotifier);
     }
 }

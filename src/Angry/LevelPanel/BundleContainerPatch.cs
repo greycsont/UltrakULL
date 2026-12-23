@@ -15,7 +15,7 @@ public static class BundleContainerPatch
     {
         if (LanguageManager.IsEnglish) return;
         if (!LanguageManager.IsAngryTranslationLoaded) return;
-        var level = LanguageManager.Current.angry.angryUi.levelPanel;
+        var level = LanguageManager.CurrentTextLang.angry.angryUi.levelPanel;
         (__instance.rootPanel[__instance.rootPanel.guid + "_reloadButtons"] as ButtonArrayField)?.SetButtonText(0, level.reloadFile);
         (__instance.rootPanel[__instance.rootPanel.guid + "_reloadButtons"] as ButtonArrayField)?.SetButtonText(1, level.forceReloadFile);
 

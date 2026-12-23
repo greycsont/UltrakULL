@@ -82,7 +82,7 @@ public static class LocalizationExtensions
         if (videoPlayer == null || videoPlayer.clip == null)
             return videoPlayer;
 
-        string folder = LanguageManager.Current.VideoFolder;
+        string folder = LanguageManager.CurrentTextLang.VideoFolder;
         if (!Directory.Exists(folder))
             return videoPlayer;
 

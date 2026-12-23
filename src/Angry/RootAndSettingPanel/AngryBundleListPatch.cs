@@ -36,7 +36,7 @@ public static class AngryBundleListPatch
 
     public static void LocalizeLevelBundleHeaderAndSearchInfo(int filterCount, int totalCount)
     {
-        var angry = LanguageManager.Current.angry;
+        var angry = LanguageManager.CurrentTextLang.angry;
         ConfigManager.levelBundlesHeader.text = angry.angryUi.rootPanel.levelBundles.Or(ConfigManager.levelBundlesHeader.text);
 		ConfigManager.searchInfo.text = string.Format(angry.angryUi.onlineSearchInfo.Or("Showing {0} of {1} bundles"), filterCount, totalCount);
     }
@@ -49,7 +49,7 @@ public static class AngryBundleListPatch
         if (!LanguageManager.IsAngryTranslationLoaded) return;
 
         var folder = AngryBundleList.displayedFolder;
-        string header = LanguageManager.Current.angry.angryUi.rootPanel.levelBundles;
+        string header = LanguageManager.CurrentTextLang.angry.angryUi.rootPanel.levelBundles;
 
         if (folder == AngryBundleList.rootFolder)
             ConfigManager.levelBundlesHeader.text = header;

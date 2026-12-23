@@ -131,7 +131,7 @@ public static partial class TextureSwapper
             WarnOnce($"decode:{file.Path}", $"Cannot decode '{file.Path}'.");
             return null;
         }
-        texture.name = $"UltrakULL:{LanguageManager.Current.Name}:{source.name}";
+        texture.name = $"UltrakULL:{LanguageManager.CurrentTextLang.Name}:{source.name}";
         ApplySampling(texture, source.filterMode, source.wrapMode, source.anisoLevel);
         return texture;
     }

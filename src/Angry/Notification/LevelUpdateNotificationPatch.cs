@@ -22,7 +22,7 @@ public static class LevelUpdateNotificationPatch
         var ui = panel.GetComponentInChildren<AngryLevelUpdateNotificationComponent>(true);
         if (ui == null) return;
 
-        var levelUpdateNotification = LanguageManager.Current.angry.angryUi.notifications.levelUpdateNotification;
+        var levelUpdateNotification = LanguageManager.CurrentTextLang.angry.angryUi.notifications.levelUpdateNotification;
         ui.gameObject.Localize<Text>(levelUpdateNotification.header, path: ["ConcretePanel", "Text (1)"]);
         ui.cancel.gameObject.Localize<Text>(levelUpdateNotification.b_cancel, path: ["Text"]);
         ui.update.gameObject.Localize<Text>(levelUpdateNotification.b_update, path: ["Text"]);

@@ -43,7 +43,7 @@ public static class SettingsPageBuilderPatch
         int currentIndex = Math.Max(0, Array.FindIndex(
             languagesId,
             id => LanguageManager.allLanguages.TryGetValue(id, out var lang)
-                  && lang == LanguageManager.Current));
+                  && lang == LanguageManager.CurrentTextLang));
 
         dropdown.SetDropdownValue(currentIndex, notify: false);
         dropdown.onValueChanged.AddListener(index =>

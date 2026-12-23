@@ -19,7 +19,7 @@ public static class ScriptUpdateNotificationPatch
         
         var ui = __instance.ui;
 
-        var scriptUpdateNotification = LanguageManager.Current.angry.angryUi.notifications.scriptUpdateNotification;
+        var scriptUpdateNotification = LanguageManager.CurrentTextLang.angry.angryUi.notifications.scriptUpdateNotification;
 
         ui.gameObject.Localize<Text>(scriptUpdateNotification.header, path: ["ConcretePanel", "Text (1)"]);
         ui.cancel.gameObject.Localize<Text>(scriptUpdateNotification.b_cancel, path: ["Text"]);

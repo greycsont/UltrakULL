@@ -15,7 +15,7 @@ public static class DifficultyFieldPatch
         if (!LanguageManager.IsAngryTranslationLoaded) return;
         if (!__instance.inited) return;
 
-        var angry = LanguageManager.Current.angry;
+        var angry = LanguageManager.CurrentTextLang.angry;
 
         __instance.currentUi.gameObject.Localize<Text>(LanguageManager.CurrentLanguage.frontend.difficulty_title, path:["DifficultyText"]);
 

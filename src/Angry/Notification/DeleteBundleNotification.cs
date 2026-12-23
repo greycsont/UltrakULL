@@ -15,7 +15,7 @@ public static class DeleteBundleNotificationPatch
         if (!LanguageManager.IsAngryTranslationLoaded) return;
         var ui = __instance.ui;
 
-        var deleteBundleNotification = LanguageManager.Current.angry.angryUi.notifications.deleteBundleNotification;
+        var deleteBundleNotification = LanguageManager.CurrentTextLang.angry.angryUi.notifications.deleteBundleNotification;
 
         ui.deleteButton.onClick.AddListener(() =>
         {
@@ -39,7 +39,7 @@ public static class DeleteBundleComponentPatch
         if (!LanguageManager.IsAngryTranslationLoaded) return;
         var ui = __instance.ui;
 
-        var deleteBundleNotification = LanguageManager.Current.angry.angryUi.notifications.deleteBundleNotification;
+        var deleteBundleNotification = LanguageManager.CurrentTextLang.angry.angryUi.notifications.deleteBundleNotification;
 
         if (__instance.timeRemaining == 0f)
         {
