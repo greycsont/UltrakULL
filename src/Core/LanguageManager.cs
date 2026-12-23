@@ -36,7 +36,6 @@ public static class LanguageManager
     public static Dictionary<string, Lang> allLanguages = new Dictionary<string, Lang>();
     public static JsonFormat CurrentLanguage => Current.Json;
     public static Lang Current { get; private set; }
-    private static ManualLogSource jsonLogger = Logger.CreateLogSource("LanguageManager");
 
     public static event Action<ValueChangedEvent<Lang>> OnLanguageChanged;
 
@@ -56,12 +55,12 @@ public static class LanguageManager
         {
             if (allLanguages.ContainsKey(Settings.lastLanguage.Value))
             {
-                jsonLogger.Log(LogLevel.Message, "Setting language to " + Settings.lastLanguage.Value);
+                Logging.Message("Setting language to " + Settings.lastLanguage.Value);
                 SetCurrentLanguage(Settings.lastLanguage.Value);
             }
             else
             {
-                jsonLogger.Log(LogLevel.Message, "Previous lang file is missing from disk: " + Settings.lastLanguage.Value);
+                Logging.Message("Previous lang file is missing from disk: " + Settings.lastLanguage.Value);
                 Logging.Warn("Setting language back to en-GB to avoid problems");
                 Core.wasLanguageReset = true;
                 SetCurrentLanguage("en-GB");
