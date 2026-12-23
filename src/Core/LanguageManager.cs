@@ -36,7 +36,10 @@ public static class LanguageManager
     public static List<Lang> allLanguages = new List<Lang>();
     public static JsonFormat CurrentLanguage => CurrentTextLanguage.Json;
     public static int CurrentTextLanguageIndex = -1;
-    public static Lang CurrentTextLanguage => allLanguages[CurrentTextLanguageIndex];
+    public static Lang CurrentTextLanguage => 
+        CurrentTextLanguageIndex >= 0 && CurrentTextLanguageIndex < allLanguages.Count
+            ? allLanguages[CurrentTextLanguageIndex]
+            : null;
 
     public static event Action<ValueChangedEvent<Lang>> OnLanguageChanged;
 
