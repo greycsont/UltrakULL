@@ -33,7 +33,7 @@ namespace UltrakULL.json;
 /// </summary>
 public static class LanguageManager
 {
-    public static Dictionary<string, Lang> allLanguages = new Dictionary<string, Lang>();
+    public static List<Lang> allLanguages = new List<Lang>();
     public static JsonFormat CurrentLanguage => CurrentTextLanguage.Json;
     public static Lang CurrentTextLanguage { get; private set; }
 
@@ -53,17 +53,18 @@ public static class LanguageManager
 
         void SelectLastLanguage()
         {
-            if (allLanguages.ContainsKey(Settings.lastLanguage.Value))
+            int languageIndex = FindLanguageIndex(Settings.lastLanguage.Value);
+            if (languageIndex != -1)
             {
                 Logging.Message("Setting language to " + Settings.lastLanguage.Value);
-                SetCurrentLanguage(Settings.lastLanguage.Value);
+                SetCurrentLanguage(languageIndex);
             }
             else
             {
                 Logging.Message("Previous lang file is missing from disk: " + Settings.lastLanguage.Value);
                 Logging.Warn("Setting language back to en-GB to avoid problems");
                 Core.wasLanguageReset = true;
-                SetCurrentLanguage("en-GB");
+                SetCurrentLanguage(FindLanguageIndex("en-GB"));
             }
         }   
     }
@@ -111,13 +112,13 @@ public static class LanguageManager
         string languageId = lang.metadata.langName;
         if (languageId == "te-mp")
             return;
-        if (allLanguages.ContainsKey(languageId))
+        if (FindLanguageIndex(languageId) != -1)
         {
             Logging.Warn($"Skipping duplicate language \"{languageId}\" from \"{file}\".");
             return;
         }
 
-        allLanguages.Add(languageId, new Lang(lang, packageFolder));
+        allLanguages.Add(new Lang(lang, packageFolder));
     }
 
     private static void LoadSubtitledSourcesConfig()
@@ -145,24 +146,25 @@ public static class LanguageManager
         }
     }
 
-    private static bool SetCurrentLanguage(string langName)
+    private static bool SetCurrentLanguage(int index)
     {
-        if (!allLanguages.TryGetValue(langName, out Lang lang))
+        if (index < 0 || index >= allLanguages.Count)
         {
-            Logging.Warn("No language found with name " + langName);
+            Logging.Warn("No language found at index " + index);
             return false;
         }
+        Lang lang = allLanguages[index];
         if (lang == CurrentTextLanguage)
         {
-            Logging.Warn("Tried to switch language to " + langName + " but it was already set as that!");
+            Logging.Warn("Tried to switch language to " + lang.Name + " but it was already set as that!");
             return false;
         }
 
         Lang previous = CurrentTextLanguage;
         CurrentTextLanguage = lang;
-        Logging.Message("Setting language to " + langName);
+        Logging.Message("Setting language to " + lang.Name);
 
-        Settings.lastLanguage.Value = langName;
+        Settings.lastLanguage.Value = lang.Name;
 
         OnLanguageChanged?.Invoke(new ValueChangedEvent<Lang>(previous, lang));
         return true;
@@ -172,12 +174,12 @@ public static class LanguageManager
     /// This is the API of changning language
     /// </summary>
     /// <param name="langName"></param>
-    public static void TrySwitchLanguage(string langName)
+    public static void TrySwitchLanguage(int index)
     {
         if (GetCurrentSceneName() != "Main Menu")
             MonoSingleton<HudMessageReceiver>.Instance?.SendHudMessage("<color=orange>Language changes will not fully take effect until the current mission is quit or restarted.</color>");
             
-        if (SetCurrentLanguage(langName))
+        if (SetCurrentLanguage(index))
             RefreshLiveUI();
     }
 
@@ -189,14 +191,18 @@ public static class LanguageManager
 
     public static string[] GetAllLanguagesDisplayName()
     {
-        return allLanguages.Values
+        return allLanguages
             .Select(language => language.DisplayName)
             .ToArray();
     }
 
     public static string[] GetAllLanguagesId()
     {
-        return allLanguages.Keys
+        return allLanguages
+            .Select(language => language.Name)
             .ToArray();
     }
+
+    public static int FindLanguageIndex(string languageId)
+        => allLanguages.FindIndex(lang => lang.Name == languageId);
 }

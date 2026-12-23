@@ -38,18 +38,14 @@ public static class SettingsPageBuilderPatch
             return;
 
         var languagesDisplayName = LanguageManager.GetAllLanguagesDisplayName();
-        var languagesId = LanguageManager.GetAllLanguagesId();
 
-        int currentIndex = Math.Max(0, Array.FindIndex(
-            languagesId,
-            id => LanguageManager.allLanguages.TryGetValue(id, out var lang)
-                  && lang == LanguageManager.CurrentTextLanguage));
+        int currentIndex = Math.Max(0, LanguageManager.allLanguages.IndexOf(LanguageManager.CurrentTextLanguage));
 
         dropdown.SetDropdownValue(currentIndex, notify: false);
         dropdown.onValueChanged.AddListener(index =>
         {
             if (index >= 0 && index < languagesDisplayName.Length)
-                LanguageManager.TrySwitchLanguage(languagesId[index]);
+                LanguageManager.TrySwitchLanguage(index);
         });
     }
 
