@@ -2309,6 +2309,8 @@ public class Metadata
     public string langDisplayName;
     [DefaultValue(false)]
     public bool langRTL;
+    [DefaultValue(false)]
+    public bool supportDubbing;
 }
 
 public class IntermissionStrings
