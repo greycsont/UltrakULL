@@ -187,13 +187,6 @@ public static class LanguageManager
         MainPatch.Instance.RefreshCurrentScene();
     }
 
-    public static bool ReloadLanguages()
-    {
-        var previewsLang = CurrentTextLanguage;
-
-        return false;
-    }
-
     public static string[] GetAllLanguagesDisplayName()
     {
         return allLanguages.Values
