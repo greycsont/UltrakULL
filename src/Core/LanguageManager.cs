@@ -126,8 +126,7 @@ public static class LanguageManager
         }
 
         string languageId = lang.metadata.langName;
-        if (languageId == "te-mp")
-            return;
+
         if (FindLanguageIndex(languageId) != -1)
         {
             Logging.Warn($"Skipping duplicate language \"{languageId}\" from \"{file}\".");
