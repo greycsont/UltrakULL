@@ -40,11 +40,18 @@ public static class LanguageManager
         CurrentTextLanguageIndex >= 0 && CurrentTextLanguageIndex < allLanguages.Count
             ? allLanguages[CurrentTextLanguageIndex]
             : null;
+    public static int CurrentVoiceLanguageIndex = -1;
+    public static Lang CurrentVoiceLanguage =>
+        CurrentVoiceLanguageIndex >= 0 && CurrentVoiceLanguageIndex < allLanguages.Count
+            ? allLanguages[CurrentVoiceLanguageIndex]
+            : null;
+
 
     public static event Action<ValueChangedEvent<Lang>> OnLanguageChanged;
 
 	#region Helper Properties
 		public static bool IsEnglish => CurrentTextLanguage?.IsEnglish ?? true;
+        public static bool IsVoiceEnglish => CurrentVoiceLanguage?.IsEnglish ?? true;
 		public static bool IsRightToLeft => CurrentTextLanguage?.IsRightToLeft ?? false;
         public static bool IsAngryTranslationLoaded => CurrentTextLanguage?.IsAngryTranslationLoaded ?? false;
 	#endregion
@@ -99,6 +106,7 @@ public static class LanguageManager
                 langName = "en-GB",
                 langDisplayName = "English",
                 langRTL = false,
+                supportDubbing = true
             },
         }, packageFolder: null));
 
