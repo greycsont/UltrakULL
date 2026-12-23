@@ -13,7 +13,7 @@ public static class OnlineStatusFilterFieldPatch
     {
         if (LanguageManager.IsEnglish) return;
         if (!LanguageManager.IsAngryTranslationLoaded) return;
-        var status = LanguageManager.CurrentTextLang?.angry?.angryUi.bundleStatus;
+        var status = LanguageManager.CurrentTextLanguage?.angry?.angryUi.bundleStatus;
 
         __instance.currentUi.installed.GetComponentInChildren<TMP_Text>(true).Localize(status.installed);
         __instance.currentUi.notInstalled.GetComponentInChildren<TMP_Text>(true).Localize(status.notInstalled);

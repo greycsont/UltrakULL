@@ -20,7 +20,7 @@ public static class LevelFieldPatch
         if (!__instance.inited) return;
         
         var ui = __instance.currentUi;
-        var angry = LanguageManager.CurrentTextLang.angry;
+        var angry = LanguageManager.CurrentTextLanguage.angry;
 
         foreach (var header in ui.headers)
         {

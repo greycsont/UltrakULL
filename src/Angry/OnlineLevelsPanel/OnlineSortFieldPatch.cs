@@ -12,7 +12,7 @@ public static class OnlineSortFieldPatch
     {
         if (LanguageManager.IsEnglish) return;
         if (!LanguageManager.IsAngryTranslationLoaded) return;
-        var sort = LanguageManager.CurrentTextLang?.angry?.angryUi.sortingOption;
+        var sort = LanguageManager.CurrentTextLanguage?.angry?.angryUi.sortingOption;
 
         __instance.currentUi.nameText.text = sort.name;
         __instance.currentUi.authorText.text = sort.author;

@@ -30,7 +30,7 @@ public static class AngryUILocalizer
 {
     public static void Localize()
     {
-        var angry = LanguageManager.CurrentTextLang?.angry.angryUi;
+        var angry = LanguageManager.CurrentTextLanguage?.angry.angryUi;
 
         LocalizeRootPanel(angry);
         LocalizeSettingPanel(angry);

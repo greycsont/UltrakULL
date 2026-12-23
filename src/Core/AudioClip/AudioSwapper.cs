@@ -6,7 +6,7 @@ namespace UltrakULL.audio;
 
 public static class AudioSwapper
 {
-    public static string SpeechFolder => LanguageManager.CurrentTextLang?.SpeechFolder ?? "";
+    public static string SpeechFolder => LanguageManager.CurrentTextLanguage?.SpeechFolder ?? "";
 
     public static void OnSceneLoaded(string sceneName)
     {

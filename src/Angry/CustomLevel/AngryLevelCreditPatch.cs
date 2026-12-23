@@ -29,7 +29,7 @@ public static class AngryLevelCreditPatch
         if (translation == null)
             return null;
 
-        return string.Format(LanguageManager.CurrentTextLang.angry.angryBundles.creditFormat, 
+        return string.Format(LanguageManager.CurrentTextLanguage.angry.angryBundles.creditFormat, 
             new []{AngryLevelText.BundleAuthor, AngryLevelText.LevelName, AngryLevelText.BundleName, translation.translator});
     }
 }

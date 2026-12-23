@@ -57,7 +57,7 @@ public static class AngryLevelText
         if (string.IsNullOrEmpty(BundleGuid) || string.IsNullOrEmpty(LevelId))
             return null;
 
-        var bundles = LanguageManager.CurrentTextLang?.angry?.angryBundles?.bundles;
+        var bundles = LanguageManager.CurrentTextLanguage?.angry?.angryBundles?.bundles;
         if (bundles == null)
             return null;
 

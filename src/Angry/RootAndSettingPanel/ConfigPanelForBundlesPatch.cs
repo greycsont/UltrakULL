@@ -13,7 +13,7 @@ public static class ConfigPanelForBundlesPatch
         if (LanguageManager.IsEnglish) return;
         if (!LanguageManager.IsAngryTranslationLoaded) return;
 
-        var open = LanguageManager.CurrentTextLang?.angry?.angryUi.rootPanel?.open;
+        var open = LanguageManager.CurrentTextLanguage?.angry?.angryUi.rootPanel?.open;
 
         __instance.buttonText = open;
     }

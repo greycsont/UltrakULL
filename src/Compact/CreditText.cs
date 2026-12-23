@@ -33,7 +33,7 @@ public static class CreditText
             return;
 
         target.text = text;
-        target.font = LanguageManager.CurrentTextLang.MainFontAsset;
+        target.font = LanguageManager.CurrentTextLanguage.MainFontAsset;
         fadeEffect.Play(seconds, fadeSeconds);
     }
 

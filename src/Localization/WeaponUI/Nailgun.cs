@@ -42,7 +42,7 @@ public static class NailgunPatch
     public static void Za(Nailgun __instance)
     {
         var nailgun = __instance;
-        var language = LanguageManager.CurrentTextLang.Json.weapon;
+        var language = LanguageManager.CurrentTextLanguage.Json.weapon;
 
         var hudText = nailgun.statusText.text;
 

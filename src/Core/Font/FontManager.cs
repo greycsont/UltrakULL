@@ -63,7 +63,7 @@ public static class FontManager
 
     public static void RefreshFallback()
     {
-        TryRegisterFallback(LanguageManager.CurrentTextLang);
+        TryRegisterFallback(LanguageManager.CurrentTextLanguage);
     }
 
     private static void TryRegisterFallback(Lang lang)
@@ -120,7 +120,7 @@ public static class FontManager
             ? MeseumFontAsset ?? TwinFont
             : TwinFont;
 
-        Lang lang = LanguageManager.CurrentTextLang;
+        Lang lang = LanguageManager.CurrentTextLanguage;
         if (lang == null || lang.IsEnglish || lang.UseFontFallback)
             return original;
 

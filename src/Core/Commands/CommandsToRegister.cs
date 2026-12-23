@@ -170,7 +170,7 @@ public sealed class CommandToRegister : CommandRoot, IConsoleLogger
 
     private static JObject LoadAngryFile(out string path)
     {
-        string folder = LanguageManager.CurrentTextLang.AngryLevelFolder;
+        string folder = LanguageManager.CurrentTextLanguage.AngryLevelFolder;
         path = Path.Combine(folder, "angry.json");
         Directory.CreateDirectory(folder);
 

@@ -34,15 +34,15 @@ namespace UltrakULL.json;
 public static class LanguageManager
 {
     public static Dictionary<string, Lang> allLanguages = new Dictionary<string, Lang>();
-    public static JsonFormat CurrentLanguage => CurrentTextLang.Json;
-    public static Lang CurrentTextLang { get; private set; }
+    public static JsonFormat CurrentLanguage => CurrentTextLanguage.Json;
+    public static Lang CurrentTextLanguage { get; private set; }
 
     public static event Action<ValueChangedEvent<Lang>> OnLanguageChanged;
 
 	#region Helper Properties
-		public static bool IsEnglish => CurrentTextLang?.IsEnglish ?? true;
-		public static bool IsRightToLeft => CurrentTextLang.IsRightToLeft;
-        public static bool IsAngryTranslationLoaded => CurrentTextLang?.IsAngryTranslationLoaded ?? false;
+		public static bool IsEnglish => CurrentTextLanguage?.IsEnglish ?? true;
+		public static bool IsRightToLeft => CurrentTextLanguage.IsRightToLeft;
+        public static bool IsAngryTranslationLoaded => CurrentTextLanguage?.IsAngryTranslationLoaded ?? false;
 	#endregion
 
 	public static void InitializeManager(string modVersion)
@@ -152,14 +152,14 @@ public static class LanguageManager
             Logging.Warn("No language found with name " + langName);
             return false;
         }
-        if (lang == CurrentTextLang)
+        if (lang == CurrentTextLanguage)
         {
             Logging.Warn("Tried to switch language to " + langName + " but it was already set as that!");
             return false;
         }
 
-        Lang previous = CurrentTextLang;
-        CurrentTextLang = lang;
+        Lang previous = CurrentTextLanguage;
+        CurrentTextLanguage = lang;
         Logging.Message("Setting language to " + langName);
 
         Settings.lastLanguage.Value = langName;
@@ -189,7 +189,7 @@ public static class LanguageManager
 
     public static bool ReloadLanguages()
     {
-        var previewsLang = CurrentTextLang;
+        var previewsLang = CurrentTextLanguage;
 
         return false;
     }
