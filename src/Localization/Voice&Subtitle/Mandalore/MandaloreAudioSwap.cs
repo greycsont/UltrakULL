@@ -14,7 +14,7 @@ public static class MandaloreAudioSwap
     [HarmonyPostfix]
     public static void Mandalore_AudioSwap(Mandalore __instance)
     {
-        if (Settings.activeDubbing.Value == false || LanguageManager.IsEnglish)
+        if (Settings.activeDubbing.Value == false || LanguageManager.IsVoiceEnglish)
             return;
 
         AudioSwapper.WhenReady(() => ApplyAudioSwap(__instance));

@@ -44,7 +44,7 @@ public static class PowerAudioSwap
 
     internal static bool ShouldReplaceAudio()
     {
-        return !LanguageManager.IsEnglish &&
+        return !LanguageManager.IsVoiceEnglish &&
                Settings.activeDubbing.Value == true;
     }
 

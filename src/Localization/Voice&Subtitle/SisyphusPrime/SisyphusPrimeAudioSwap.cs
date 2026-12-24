@@ -13,7 +13,7 @@ public class SisyphusPrimeAudioSwap
     [HarmonyPostfix]
     public static void SisyphusPrimeAudioSwapPatch(SisyphusPrime __instance)
     {
-        if (Settings.activeDubbing.Value == false || LanguageManager.IsEnglish)
+        if (Settings.activeDubbing.Value == false || LanguageManager.IsVoiceEnglish)
             return;
 
         AudioSwapper.WhenReady(() => ApplyAudioSwap(__instance));

@@ -6,13 +6,13 @@ namespace UltrakULL.audio;
 
 public static class AudioSwapper
 {
-    public static string SpeechFolder => LanguageManager.CurrentTextLanguage?.SpeechFolder ?? "";
+    public static string SpeechFolder => LanguageManager.CurrentVoice.SpeechFolder ?? "";
 
     public static void OnSceneLoaded(string sceneName)
     {
         AudioLoader.Instance.Clear();
 
-        if (LanguageManager.IsEnglish 
+        if (LanguageManager.IsVoiceEnglish
             || Settings.activeDubbing.Value == false)
             return;
 
@@ -21,7 +21,7 @@ public static class AudioSwapper
 
     public static void WhenReady(Action swap)
     {
-        if (LanguageManager.IsEnglish || swap == null)
+        if (LanguageManager.IsVoiceEnglish || swap == null)
             return;
 
         AudioLoader.Instance.WhenReady(() =>
@@ -39,7 +39,7 @@ public static class AudioSwapper
 
     public static AudioClip SwapClipWithFile(AudioClip sourceClip, string audioFilePath)
     {
-        if (LanguageManager.IsEnglish)
+        if (LanguageManager.IsVoiceEnglish)
             return sourceClip;
 
         try
