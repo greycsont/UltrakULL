@@ -289,6 +289,13 @@ public static class LanguageManager
             .ToArray();
     }
 
+    public static string[] GetAllVoiceDisplayName()
+    {
+        return allVoicePacks
+            .Select(voice => voice.DisplayName)
+            .ToArray();
+    }
+
     public static string[] GetAllLanguagesId()
     {
         return allLanguages
