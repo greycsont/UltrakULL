@@ -40,10 +40,13 @@ public static class LanguageManager
         CurrentTextLanguageIndex >= 0 && CurrentTextLanguageIndex < allLanguages.Count
             ? allLanguages[CurrentTextLanguageIndex]
             : null;
+
+    
+    public static List<VoicePack> allVoicePacks = new List<VoicePack>();
     public static int CurrentVoiceLanguageIndex = -1;
-    public static Lang CurrentVoiceLanguage =>
-        CurrentVoiceLanguageIndex >= 0 && CurrentVoiceLanguageIndex < allLanguages.Count
-            ? allLanguages[CurrentVoiceLanguageIndex]
+    public static VoicePack CurrentVoiceLanguage =>
+        CurrentVoiceLanguageIndex >= 0 && CurrentVoiceLanguageIndex < allVoicePacks.Count
+            ? allVoicePacks[CurrentVoiceLanguageIndex]
             : null;
 
 
@@ -76,6 +79,18 @@ public static class LanguageManager
                 Logging.Warn("Setting language back to en-GB to avoid problems");
                 Core.wasLanguageReset = true;
                 SetCurrentLanguage(FindLanguageIndex("en-GB"));
+            }
+
+            int voiceIndex = FindVoiceIndex(Settings.lastVoiceLanguage.Value);
+            if (voiceIndex != -1)
+            {
+                Logging.Message($"Setting voice to {Settings.lastVoiceLanguage.Value}");
+                SetCurrentVoice(voiceIndex);
+            }
+            else
+            {
+                Logging.Warn($"missing voice on that id");
+                SetCurrentVoice(0);
             }
         }   
     }
@@ -110,6 +125,14 @@ public static class LanguageManager
             },
         }, packageFolder: null));
 
+        allVoicePacks.Add(new VoicePack
+        {
+            Id = "en-GB",
+            DisplayName = "English",
+            SpeechFolder = null,
+            IsEnglish = true
+        });
+
         LoadLanguagesInDirectory(ConfigPaths.LanguagesDirectory);
 
         // Compatibility with releases that stored <language>.json directly in config/ultrakull.
@@ -125,6 +148,7 @@ public static class LanguageManager
     private static void LoadLanguageFile(string file, string packageFolder)
     {
         Logging.Info($"Trying to load \"{file}\"");
+
         if (!TryLoad(file, out JsonFormat lang)
             || lang?.metadata == null
             || string.IsNullOrWhiteSpace(lang.metadata.langName))
@@ -141,7 +165,20 @@ public static class LanguageManager
             return;
         }
 
-        allLanguages.Add(new Lang(lang, packageFolder));
+        var langObj = new Lang(lang, packageFolder);
+
+        allLanguages.Add(langObj);
+
+        if (langObj.Json.metadata.supportDubbing)
+        {
+            allVoicePacks.Add(new VoicePack
+            {
+                Id = langObj.Name,
+                DisplayName = langObj.DisplayName,
+                SpeechFolder = langObj.SpeechFolder,
+                IsEnglish = langObj.IsEnglish,
+            });
+        }
     }
 
     private static void LoadSubtitledSourcesConfig()
@@ -202,9 +239,41 @@ public static class LanguageManager
     {
         if (GetCurrentSceneName() != "Main Menu")
             MonoSingleton<HudMessageReceiver>.Instance?.SendHudMessage("<color=orange>Language changes will not fully take effect until the current mission is quit or restarted.</color>");
-            
+
         if (SetCurrentLanguage(index))
             RefreshLiveUI();
+    }
+
+    public static void TrySwitchVoice(int index)
+    {
+        SetCurrentVoice(index);
+    }
+
+    public static bool SetCurrentVoice(int index)
+    {
+        if (index < 0 || index >= allVoicePacks.Count)
+        {
+            Logging.Warn($"No voice pack found at index {index}");
+            return false;
+        }
+
+        if (CurrentVoiceLanguageIndex == index)
+        {
+            Logging.Warn($"Please don't order a bar in the bar, aka you selected same voice pack!");
+            return false;
+        }
+
+        var voicePack = allVoicePacks[index];
+
+        var previousIndex = CurrentVoiceLanguageIndex;
+        CurrentVoiceLanguageIndex = index;
+
+
+        Logging.Message($"Setting the voice to {CurrentVoiceLanguage.DisplayName}");
+
+        Settings.lastVoiceLanguage.Value = CurrentVoiceLanguage.Id;
+
+        return true;
     }
 
     /// <summary>Refreshes the UI objects that already exist in the active scene.</summary>
@@ -229,4 +298,7 @@ public static class LanguageManager
 
     public static int FindLanguageIndex(string languageId)
         => allLanguages.FindIndex(lang => lang.Name == languageId);
+
+    public static int FindVoiceIndex(string Id)
+        => allVoicePacks.FindIndex(voice => voice.Id == Id);
 }
