@@ -18,13 +18,21 @@ public class SceneHelperPatch
     /// not when loading blocker enabled
     /// </summary>
     /// <param name="__instance"></param>
-    [HarmonyPatch(nameof(SceneHelper.OnSceneLoaded))] [HarmonyPostfix]
+    [HarmonyPatch(nameof(SceneHelper.OnSceneLoaded))] [HarmonyPrefix]
     public static void LoadingTextPatch_Postfix(SceneHelper __instance)
     {
-        if(LanguageManager.IsEnglish) 
-            return;
+        string loadingText;
 
-        __instance.loadingBlocker.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.misc.loading,
+        if(LanguageManager.IsEnglish)
+        {
+            loadingText = "LOADING";
+        }
+        else
+        {
+            loadingText = LanguageManager.CurrentTextLanguage.Json.misc.loading;
+        }
+
+        __instance.loadingBlocker.Localize<TextMeshProUGUI>(loadingText,
             path: ["Panel", "Text"]);
     }
 }
