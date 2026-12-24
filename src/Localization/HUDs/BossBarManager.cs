@@ -9,16 +9,12 @@ namespace UltrakULL.Harmony_Patches;
 public static class LocalizeBossBar
 {
     // Patch for CreateBossBar
-    [HarmonyPatch(nameof(BossBarManager.CreateBossBar))] [HarmonyPrefix]
-    public static void CreateBossBar_Prefix(BossHealthBar bossBar)
+    [HarmonyPrefix]
+    [HarmonyPatch(nameof(BossBarManager.CreateBossBar))]
+    [HarmonyPatch(nameof(BossBarManager.UpdateBossBar))]
+    public static void UpdateAndUpdateBossBarPrefix(BossHealthBar bossBar)
     {
-        LocalizeName(bossBar);
-    }
-
-    // Patch for UpdateBossBar
-    [HarmonyPatch(nameof(BossBarManager.UpdateBossBar))] [HarmonyPrefix]
-    public static void UpdateBossBar_Prefix(BossHealthBar bossBar)
-    {
+        if (LanguageManager.IsEnglish) return;
         LocalizeName(bossBar);
     }
 
