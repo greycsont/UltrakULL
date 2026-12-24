@@ -43,10 +43,10 @@ public static class LanguageManager
 
     
     public static List<VoicePack> allVoicePacks = new List<VoicePack>();
-    public static int CurrentVoiceLanguageIndex = -1;
-    public static VoicePack CurrentVoiceLanguage =>
-        CurrentVoiceLanguageIndex >= 0 && CurrentVoiceLanguageIndex < allVoicePacks.Count
-            ? allVoicePacks[CurrentVoiceLanguageIndex]
+    public static int CurrentVoiceIndex = -1;
+    public static VoicePack CurrentVoice =>
+        CurrentVoiceIndex >= 0 && CurrentVoiceIndex < allVoicePacks.Count
+            ? allVoicePacks[CurrentVoiceIndex]
             : null;
 
 
@@ -54,7 +54,7 @@ public static class LanguageManager
 
 	#region Helper Properties
 		public static bool IsEnglish => CurrentTextLanguage?.IsEnglish ?? true;
-        public static bool IsVoiceEnglish => CurrentVoiceLanguage?.IsEnglish ?? true;
+        public static bool IsVoiceEnglish => CurrentVoice?.IsEnglish ?? true;
 		public static bool IsRightToLeft => CurrentTextLanguage?.IsRightToLeft ?? false;
         public static bool IsAngryTranslationLoaded => CurrentTextLanguage?.IsAngryTranslationLoaded ?? false;
 	#endregion
@@ -257,7 +257,7 @@ public static class LanguageManager
             return false;
         }
 
-        if (CurrentVoiceLanguageIndex == index)
+        if (CurrentVoiceIndex == index)
         {
             Logging.Warn($"Please don't order a bar in the bar, aka you selected same voice pack!");
             return false;
@@ -265,13 +265,13 @@ public static class LanguageManager
 
         var voicePack = allVoicePacks[index];
 
-        var previousIndex = CurrentVoiceLanguageIndex;
-        CurrentVoiceLanguageIndex = index;
+        var previousIndex = CurrentVoiceIndex;
+        CurrentVoiceIndex = index;
 
 
-        Logging.Message($"Setting the voice to {CurrentVoiceLanguage.DisplayName}");
+        Logging.Message($"Setting the voice to {CurrentVoice.DisplayName}");
 
-        Settings.lastVoiceLanguage.Value = CurrentVoiceLanguage.Id;
+        Settings.lastVoiceLanguage.Value = CurrentVoice.Id;
 
         return true;
     }
