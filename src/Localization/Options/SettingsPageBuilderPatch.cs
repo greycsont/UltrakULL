@@ -34,7 +34,8 @@ public static class SettingsPageBuilderPatch
     public static void BuildPagePostfixForBindDropdown(SettingsPageBuilder __instance)
     {
         if (__instance.name.ToUpper() != "GENERAL"
-            || !__instance.TryGetItemBuilderInstance<SettingsDropdown>(LanguageOptions.languageItem, out var dropdown))
+            || !__instance.TryGetItemBuilderInstance<SettingsDropdown>(LanguageOptions.languageItem, out var dropdown)
+            || !__instance.TryGetItemBuilderInstance<SettingsDropdown>(LanguageOptions.voiceItem, out var voiceDropdown))
             return;
 
         var languagesDisplayName = LanguageManager.GetAllLanguagesDisplayName();
@@ -44,8 +45,15 @@ public static class SettingsPageBuilderPatch
         dropdown.SetDropdownValue(currentIndex, notify: false);
         dropdown.onValueChanged.AddListener(index =>
         {
-            if (index >= 0 && index < languagesDisplayName.Length)
-                LanguageManager.TrySwitchLanguage(index);
+            LanguageManager.TrySwitchLanguage(index);
+        });
+
+        int currentVoiceIndex = Math.Max(0, LanguageManager.allVoicePacks.IndexOf(LanguageManager.CurrentVoice));
+
+        voiceDropdown.SetDropdownValue(currentVoiceIndex, notify: false);
+        voiceDropdown.onValueChanged.AddListener(index =>
+        {
+            LanguageManager.TrySwitchVoice(index);
         });
     }
 
