@@ -67,6 +67,9 @@ public static class SendHudMessagePatch
     [HarmonyPatch(nameof(HudMessageReceiver.ShowHudMessage))] [HarmonyPrefix]
     private static void TranslateInputs(HudMessageReceiver __instance)
     {
+        if (LanguageManager.IsEnglish)
+            return;
+
         if (__instance.inputs == null || __instance.inputs.Length == 0)
             return;
 
