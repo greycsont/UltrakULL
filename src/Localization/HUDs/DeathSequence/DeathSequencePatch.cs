@@ -17,12 +17,13 @@ public static class DeathSequencePatch
 
         __instance.tabl.fullText = LanguageManager.CurrentLanguage.misc.DeathSequence.Or(__instance.tabl.fullText);
 
-        var textOverride = FindComponent<TextOverride>(__instance.deathScreen, "YouDiedText"); 
-
         var deathScreenText = LanguageManager.CurrentLanguage.misc.youDied1 + "\n\n\n\n\n" + LanguageManager.CurrentLanguage.misc.youDied2;
 
-        textOverride.m_DualShockText = deathScreenText;
-        textOverride.m_GenericText = deathScreenText;
-        textOverride.m_KeyboardText = deathScreenText;
+        __instance.deathScreen.Localize<TextOverride>(textOverride =>
+        {
+            textOverride.m_DualShockText = deathScreenText;
+            textOverride.m_GenericText = deathScreenText;
+            textOverride.m_KeyboardText = deathScreenText;
+        }, path: ["YouDiedText"]);
     }
 }
