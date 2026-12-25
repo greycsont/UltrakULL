@@ -30,7 +30,7 @@ public static class SubtitledAudioSourcesReplacer
                 var target = GetObject(gameObject);
                 var subtitledAudioSource = target.GetComponent<SubtitledAudioSource>();
 
-                if (ActiveDubbingEnabled())
+                if (!LanguageManager.IsVoiceEnglish)
                     audioReplacements.Add((
                         target.GetComponentInChildren<AudioSource>(),
                         Combine(SpeechFolder, objectReference.AudioPath)));
@@ -52,10 +52,6 @@ public static class SubtitledAudioSourcesReplacer
         });
     }
 
-    private static bool ActiveDubbingEnabled()
-    {
-        return Settings.activeDubbing.Value == true;
-    }
 
     private static bool TryLoadMetadata(out List<SubtitledObjectReference> references)
     {

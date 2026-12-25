@@ -12,8 +12,7 @@ public static class AudioSwapper
     {
         AudioLoader.Instance.Clear();
 
-        if (LanguageManager.IsVoiceEnglish
-            || Settings.activeDubbing.Value == false)
+        if (LanguageManager.IsVoiceEnglish)
             return;
 
         AudioLoader.Instance.PreloadScene(sceneName);

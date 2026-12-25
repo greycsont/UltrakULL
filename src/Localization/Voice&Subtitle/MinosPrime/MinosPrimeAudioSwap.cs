@@ -13,7 +13,7 @@ public class MinosPrimeAudioSwap
     [HarmonyPostfix]
     public static void MinosPrime_VoiceSwap(MinosPrime __instance)
     {
-        if (Settings.activeDubbing.Value == false || LanguageManager.IsVoiceEnglish)
+        if (LanguageManager.IsVoiceEnglish)
             return;
 
         AudioSwapper.WhenReady(() => ApplyVoiceSwap(__instance));

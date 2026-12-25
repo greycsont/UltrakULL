@@ -13,7 +13,7 @@ public static class GabrielSecondAudioSwap
     [HarmonyPatch(nameof(GabrielSecond.Awake))] [HarmonyPostfix]
     public static void GabrielSecond_VoiceSwap(GabrielSecond __instance)
     {
-        if (Settings.activeDubbing.Value == false || LanguageManager.IsVoiceEnglish)
+        if (LanguageManager.IsVoiceEnglish)
             return;
 
         AudioSwapper.WhenReady(() =>
