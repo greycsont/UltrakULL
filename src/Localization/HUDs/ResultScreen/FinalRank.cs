@@ -182,8 +182,12 @@ public static class LocalizePInResultsScreen
         typeof(LocalizePInResultsScreen),
         nameof(LocalizePInResultsScreen.LocalizeP)
     );
+
     public static string LocalizeP(string P)
     {
+        if (LanguageManager.IsEnglish)
+            return P;
+
         return (
             "<color=orange>{0}</color>".FormatWith(LanguageManager.CurrentLanguage.shop.shop_moneyCount)
         ).Or(P);
