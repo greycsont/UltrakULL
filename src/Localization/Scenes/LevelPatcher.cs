@@ -72,9 +72,9 @@ public static partial class LevelPatcher
         ["Level 5-S"] = (null, PatchLevel5_S),
         ["Level 7-S"] = (null, PatchLevel7_S),
         // ===== Prime Sanctum =====
-        ["Level P-1"] = (null, PrimeSanctum.Patch),
-        ["Level P-2"] = (null, PrimeSanctum.Patch),
-        ["Level P-3"] = (null, PrimeSanctum.Patch),
+        ["Level P-1"] = (null, PrimeSanctum.PatchP_1),
+        ["Level P-2"] = (null, PrimeSanctum.PatchP_2),
+        ["Level P-3"] = (null, null),
         // ===== Intermission =====
         ["Intermission1"] = (null, Intermission.Act1Int),
         ["Intermission2"] = (null, Intermission.Act2Int),
