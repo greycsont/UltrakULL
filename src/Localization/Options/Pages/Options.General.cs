@@ -54,14 +54,28 @@ public static partial class Options
 
         generalContent.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.options.general_levelLeaderboards, path: ["Level Leaderboards", "Text"]);
 
-        generalContent.transform.GetChild(10).gameObject.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.options.general_restartWarning, path: ["Text"]);
+        generalContent.Localize<Transform>(content =>
+        {
+            // I love and hate Unity
+            //   https://docs.unity.com/en-us/engine/6000.7/script-reference/unityengine/transform
+            //   check the Remarks section
+            foreach (Transform child in content)
+            {
+                if (child.name != "Mission Restart/Quit Warning")
+                    continue;
 
-        GameObject restartWarningList = FindDescendant(generalContent.transform.GetChild(10).gameObject, "Dropdown(Clone)");
-        TMP_Dropdown restartWarningDropdown = restartWarningList.GetComponent<TMP_Dropdown>();
-        List<TMP_Dropdown.OptionData> restartWarningListText = restartWarningDropdown.options;
-        restartWarningListText[0].Localize(LanguageManager.CurrentLanguage.options.general_restartWarningAlwaysOn);
-        restartWarningListText[1].Localize(LanguageManager.CurrentLanguage.options.general_restartWarningOnlyCG);
-        restartWarningListText[2].Localize(LanguageManager.CurrentLanguage.options.general_restartWarningAlwaysOff);
+                child.gameObject.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.options.general_restartWarning, 
+                    path: ["Text"]);
+
+                var restartWarningList = FindDescendant(child.gameObject, "Dropdown(Clone)");
+                var restartWarningDropdown = restartWarningList.GetComponent<TMP_Dropdown>();
+                var restartWarningListText = restartWarningDropdown.options;
+                restartWarningListText[0].Localize(LanguageManager.CurrentLanguage.options.general_restartWarningAlwaysOn);
+                restartWarningListText[1].Localize(LanguageManager.CurrentLanguage.options.general_restartWarningOnlyCG);
+                restartWarningListText[2].Localize(LanguageManager.CurrentLanguage.options.general_restartWarningAlwaysOff);
+                break;
+            }
+        }, path: []);
 
         generalContent.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.options.general_sandboxOverwrite, path: ["Sandbox Save Overwrite Warning", "Text"]);
 
