@@ -21,7 +21,7 @@ public static class LanguageOptions
     {
         // The language dropdown with it's options
         languageItem = ScriptableObject.CreateInstance<SettingsItem>();
-        languageItem.label = "LANGUAGE";
+        languageItem.label = "DISPLAY LANGUAGE";
         languageItem.itemType = SettingsItemType.Dropdown;
         languageItem.dropdownType = SettingsDropdownType.List;
         languageItem.dropdownList = LanguageManager.GetAllLanguagesDisplayName();
@@ -29,7 +29,7 @@ public static class LanguageOptions
         languageItem.noResetButton = true;
 
         voiceItem = ScriptableObject.CreateInstance<SettingsItem>();
-        voiceItem.label = "VOICE";
+        voiceItem.label = "VOICE LANGUAGE";
         voiceItem.itemType = SettingsItemType.Dropdown;
         voiceItem.dropdownType = SettingsDropdownType.List;
         voiceItem.dropdownList = LanguageManager.GetAllVoiceDisplayName();
