@@ -19,6 +19,21 @@ public static class DeathZonePatch
     public static IEnumerable<CodeInstruction> BuildPageTranspiler(IEnumerable<CodeInstruction> instructions)
     {
         var codeMatcher = new CodeMatcher(instructions);
-        return codeMatcher.InstructionEnumeration();
+
+        return codeMatcher
+            .MatchForward(false,
+                new CodeMatch(i => i.opcode == OpCodes.Ldstr && (string)i.operand == "<color=grey>"))
+            .ThrowIfInvalid("I can't find the fucking location where second AddPoints is called!")
+            .RemoveInstruction() // remove <color=grey>
+            .Advance(-5)
+            .RemoveInstructions(5) // fuck
+            .Advance(2)
+            .RemoveInstructions(4)
+            .MatchForward(false,
+                new CodeMatch(i => i.Calls(AddPointsMethodInfo)))
+            .Advance(-2)
+            .SetOperandAndAdvance("<color=grey>")
+            .SetOperandAndAdvance("</color>")
+            .InstructionEnumeration();
     }
 }
