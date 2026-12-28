@@ -23,13 +23,6 @@ public class LocalizeLevelSelectLeaderboard
         {
             return;
         }
-        LeaderboardProperties.Difficulties[0] = LanguageManager.CurrentLanguage.frontend.difficulty_harmless;
-        LeaderboardProperties.Difficulties[1] =  LanguageManager.CurrentLanguage.frontend.difficulty_lenient;
-        LeaderboardProperties.Difficulties[2] =  LanguageManager.CurrentLanguage.frontend.difficulty_standard;
-        LeaderboardProperties.Difficulties[3] =  LanguageManager.CurrentLanguage.frontend.difficulty_violent;
-        LeaderboardProperties.Difficulties[4] =  LanguageManager.CurrentLanguage.frontend.difficulty_brutal;
-        //not yet
-        //LeaderboardProperties.Difficulties[5] = LanguageManager.CurrentLanguage.frontend.difficulty_umd;
 
         __instance.anyPercentLabel.text = LanguageManager.CurrentLanguage.frontend.leaderboard_anyPercent;
         __instance.pRankLabel.text = LanguageManager.CurrentLanguage.frontend.leaderboard_pPercent;
