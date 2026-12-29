@@ -19,7 +19,23 @@ public static partial class Options
     {
         //General options
         GameObject generalContent = FindDescendant(generalOptions, "Scroll Rect", "Contents");
-        //-- WEAPONS -- 
+        // -- LANGUAGE --
+        generalContent.Localize<TextMeshProUGUI>("-- {0} --".FormatWith(LanguageManager.CurrentLanguage.options.language_title),
+            path: ["-- Language --", "Text"]);
+
+        generalContent.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.options.language_displayLanguage,
+            path: ["Display Language", "Text"]);
+
+        generalContent.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.options.language_voiceLanguage,
+            path: ["Voice Language", "Text"]);
+
+        generalContent.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.options.language_languageFolder,
+            path: ["Language Folder", "Text"]);
+
+        generalContent.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.options.language_open,
+            path: ["Language Folder", "Action Button(Clone)", "Text"]);
+
+        //-- WEAPONS --
         generalContent.Localize<TextMeshProUGUI>("-- {0} --".FormatWith(LanguageManager.CurrentLanguage.options.controls_weapons), path: ["-- Weapons --", "Text"]);
 
         generalContent.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.options.general_rememberWeapon, path: ["Remember Last Used Weapon Variation", "Text"]);
