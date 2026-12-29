@@ -28,6 +28,13 @@ public class LocalizeLevelSelectLeaderboard
         __instance.noItemsPanel.Localize<Text>(LanguageManager.CurrentLanguage.frontend.leaderboard_noEntries,
             path: ["Text"]);
     }
+
+    [HarmonyPatch(nameof(LevelSelectLeaderboard.Fetch))] [HarmonyTranspiler]
+    public static IEnumerable<CodeInstruction> FetchTranspiler(IEnumerable<CodeInstruction> instructions)
+    {
+        var codeMatcher = new CodeMatcher(instructions);
+        return codeMatcher.InstructionEnumeration();
+    }
 }
 
 // End menu
