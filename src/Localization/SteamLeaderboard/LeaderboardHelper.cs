@@ -1,7 +1,5 @@
-using System.Collections.Generic;
-using System.IO;
+using System;
 using System.Reflection;
-using System.Reflection.Emit;
 using HarmonyLib;
 using static UltrakULL.json.LanguageManager;
 
@@ -11,7 +9,13 @@ namespace UltrakULL;
 
 public static class LeaderboardHelper
 {
-    public static MethodInfo ToUpperMethodInfo = AccessTools.Method(
+    public static readonly MethodInfo ToUpperMethodInfo = AccessTools.Method(
+        typeof(string),
+        nameof(string.ToUpper),
+        Type.EmptyTypes
+    );
+
+    public static MethodInfo LocalizeDifficultyMehodInfo = AccessTools.Method(
         typeof(LeaderboardHelper),
         nameof(LeaderboardHelper.LocalizeDifficulty),
         new[] {typeof(string)}
