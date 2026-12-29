@@ -4548,8 +4548,10 @@ public class Option
     public string language_displayLanguage;
     [DefaultValue("VOICE LANGUAGE")]
     public string language_voiceLanguage;
-    [DefaultValue("OPEN LANGUAGE FOLDER")]
-    public string language_openLanguageFolder;
+    [DefaultValue("LANGUAGE FOLDER")]
+    public string language_languageFolder;
+    [DefaultValue("OPEN")]
+    public string language_open;
 }
 
 public class Tutorial
