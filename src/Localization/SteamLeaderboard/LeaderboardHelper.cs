@@ -23,6 +23,9 @@ public static class LeaderboardHelper
 
     public static string LocalizeDifficulty(string input)
     {
+        if (IsEnglish)
+            return input;
+
         var translatedDiff = input switch
         {
             "Harmless" => CurrentLanguage.frontend.difficulty_harmless,
