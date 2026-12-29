@@ -4544,8 +4544,10 @@ public class Option
 
     [DefaultValue("LANGUAGE")]
     public string language_title;
-    [DefaultValue(" LANGUAGES ")]
-    public string language_languages;
+    [DefaultValue("DISPLAY LANGUAGE")]
+    public string language_displayLanguage;
+    [DefaultValue("VOICE LANGUAGE")]
+    public string language_voiceLanguage;
     [DefaultValue("OPEN LANGUAGE FOLDER")]
     public string language_openLanguageFolder;
 }
