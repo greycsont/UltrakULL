@@ -236,8 +236,4 @@ public class MainPatch : BaseUnityPlugin
 		ApplySceneLocalization(scene, mode, clearObjectCaches: true, sceneEntry: true);
 	}
 
-	public void RefreshCurrentScene()
-	{
-		ApplySceneLocalization(SceneManager.GetActiveScene(), LoadSceneMode.Single, clearObjectCaches: false, sceneEntry: false);
-	}
 }

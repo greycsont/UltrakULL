@@ -240,8 +240,7 @@ public static class LanguageManager
         if (GetCurrentSceneName() != "Main Menu")
             MonoSingleton<HudMessageReceiver>.Instance?.SendHudMessage("<color=orange>Language changes will not fully take effect until the current mission is quit or restarted.</color>");
 
-        if (SetCurrentLanguage(index))
-            RefreshLiveUI();
+        SetCurrentLanguage(index);
     }
 
     public static void TrySwitchVoice(int index)
@@ -274,12 +273,6 @@ public static class LanguageManager
         Settings.lastVoiceLanguage.Value = CurrentVoice.Id;
 
         return true;
-    }
-
-    /// <summary>Refreshes the UI objects that already exist in the active scene.</summary>
-    private static void RefreshLiveUI()
-    {
-        MainPatch.Instance.RefreshCurrentScene();
     }
 
     public static string[] GetAllLanguagesDisplayName()
