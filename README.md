@@ -7,7 +7,7 @@
 支持游戏本体和 AngryLevelLoader 部分界面的翻译
 
 ## 如何安装
-在安装之前请确保你已经安装过了 UltrakULL 或者说汉化，因为本项目不附带翻译文本文件
+在安装之前请确保你已经安装过了 UltrakULL 不，应该说汉化，因为本项目不附带翻译文本文件
 
 关于手动安装... 检查 BepInEx/plugins 下有没有 UltrakULL 相关文件夹，删了把这个扔进去就好了 
 
@@ -30,6 +30,8 @@ DjPixel_, 6r3^2n, RewTwn, あぽう二 和 _Lenna__
 以上排名不分先后（到底是谁会给这个排名啊）
 
 ## 特别鸣谢 
+凯麻bot
+
 NeverminD71011, egg34, baiyu2413, sr1317以及参与ATC的大家（
 
 以及：
