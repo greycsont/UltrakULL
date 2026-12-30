@@ -8,45 +8,45 @@ namespace UltrakULL.json;
 
 public class JsonFormat
 {
-    public Metadata metadata;
-    public FrontEnd frontend;
-    public Tutorial tutorial;
-    public Rank ranks;
+    public Metadata metadata = new();
+    public FrontEnd frontend = new();
+    public Tutorial tutorial = new();
+    public Rank ranks = new();
 
-    public Overture prelude;
-    public a1 act1;
-    public a2 act2;
-    public a3 act3;
-    public Enc encore;
-    public CG cyberGrind;
-    public Prime primeSanctum;
-    public Secret secretLevels;
-    public IntermissionStrings intermission;
-    public Museum devMuseum;
-    public FishingStrings fishing;
-    public WashingStrings washing;
+    public Overture prelude = new();
+    public a1 act1 = new();
+    public a2 act2 = new();
+    public a3 act3 = new();
+    public Enc encore = new();
+    public CG cyberGrind = new();
+    public Prime primeSanctum = new();
+    public Secret secretLevels = new();
+    public IntermissionStrings intermission = new();
+    public Museum devMuseum = new();
+    public FishingStrings fishing = new();
+    public WashingStrings washing = new();
 
-    public PauseMenu pauseMenu;
-    public Option options;
+    public PauseMenu pauseMenu = new();
+    public Option options = new();
 
-    public Levels levelNames;
-    public Challenges levelChallenges;
-    public EnemyNames enemyNames;
-    public EnemyBioStrings enemyBios;
-    public ShopStrings shop;
-    public LevelTips levelTips;
+    public Levels levelNames = new();
+    public Challenges levelChallenges = new();
+    public EnemyNames enemyNames = new();
+    public EnemyBioStrings enemyBios = new();
+    public ShopStrings shop = new();
+    public LevelTips levelTips = new();
 
-    public Book books;
-    public VisualNovel visualnovel;
-    public Subtitles subtitles;
+    public Book books = new();
+    public VisualNovel visualnovel = new();
+    public Subtitles subtitles = new();
 
-    public Style style;
-    public CheatStrings cheats;
-    public Misc misc;
-    public InputStrings inputStrings;
-    public Weapon weapon;
+    public Style style = new();
+    public CheatStrings cheats = new();
+    public Misc misc = new();
+    public InputStrings inputStrings = new();
+    public Weapon weapon = new();
 
-    public SandboxStrings sandbox;
+    public SandboxStrings sandbox = new();
 }
 
 public class FishingStrings
@@ -6122,7 +6122,7 @@ public class Museum
 
 public class Misc
 {
-    public Dictionary<string, Dictionary<string, string>> teleportLevels;
+    public Dictionary<string, Dictionary<string, string>> teleportLevels = new();
 
     [DefaultValue("CAN'T PUNCH IF YOU HAVE NO ARM EQUIPPED, DUMBASS")]
     public string hud_noArm1;
@@ -6565,4 +6565,3 @@ public class SandboxStrings
     [DefaultValue("PITR")]
     public string sandbox_shop_pitr;
 }
-
