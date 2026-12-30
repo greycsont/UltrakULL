@@ -503,6 +503,9 @@ public static class DevMuseum
 	private static void PatchChess()
 	{
 		GameObject gameObjectChild = FindDescendant(GetInactiveRootObject("__Room_Aquarium"), "Geo", "Chess");
+        // I personally believe these two need to have a ChessManager patch instead of this bs
+		gameObjectChild.Localize<TextMeshPro>(LanguageManager.CurrentLanguage.devMuseum.museum_chessWhitewin, path: ["WhiteWin", "WinText"]);
+		gameObjectChild.Localize<TextMeshPro>(LanguageManager.CurrentLanguage.devMuseum.museum_chessBlackwin, path: ["BlackWin", "WinText"]);
 		GameObject gameObjectChild2 = FindDescendant(gameObjectChild, "PuzzleScreen", "Canvas", "Background", "Main Window");
 		gameObjectChild2.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.devMuseum.museum_chessVs, path: ["Versus Text"]);
 		gameObjectChild2.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.devMuseum.museum_chessNewgame, path: ["Start New Game Button", "Text"]);
@@ -514,8 +517,6 @@ public static class DevMuseum
 		gameObjectChild2.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.devMuseum.museum_chessPlayer, path: ["White", "Player Button", "Text"]);
 		gameObjectChild2.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.devMuseum.museum_chessSettingsclose, path: ["Settings", "Main Window", "Close Button", "Text"]);
 		gameObjectChild2.Localize<TextMeshProUGUI>("{0}:".FormatWith( LanguageManager.CurrentLanguage.devMuseum.museum_chessBot), path: ["Settings", "Main Window", "Set Elo", "Slider", "Bot Text"]);
-		gameObjectChild.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.devMuseum.museum_chessWhitewin, path: ["WhiteWin", "WinText"]);
-		gameObjectChild.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.devMuseum.museum_chessBlackwin, path: ["BlackWin", "WinText"]);
 
 	GameObject chessPieces = FindDescendant(gameObjectChild, "ChessPieces");
 
