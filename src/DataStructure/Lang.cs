@@ -14,6 +14,7 @@ namespace UltrakULL.json;
 public sealed class Lang
 {
     public JsonFormat Json { get;}
+    public StyleBonusCache StyleBonus { get; }
 
     public AngryTranslation angry = new ();
     public string Name => Json.metadata.langName;
@@ -74,6 +75,8 @@ public sealed class Lang
         }
 
         LoadAngryTranslation(AngryLevelFolder);
+
+        StyleBonus = new StyleBonusCache(json);
 
         Logging.Info($"Loaded language: {this.Name}, author: {this.Json.metadata.langAuthor}, new format: {(packageFolder == null ? "N" : "Y")}, is font loaded: {this.IsFontLoaded}, is its own font: {isOwnFont}");
 
