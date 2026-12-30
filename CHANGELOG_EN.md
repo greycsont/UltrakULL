@@ -1,3 +1,51 @@
+## 1.5.0
+New:
+- Moved the legacy UI to the base game's built-in UI system (the reason to call it `system` because it's... ehhh source code's logic is messy)
+
+Fix:
+- **Fixed the cybergrind's score submission will break after entering any act in level select, this will happens on all version after 1.2.0 of original UltrakULL in 3 years ago (This text is written at 29/12/2026)**
+- Fixed the leaderboard at result screen may not translated
+- Fixed the General and Element category title in Option's hud page does not have space on the left and right
+- Fixed that two line break was between `act2_intermission_third4` and `act2_intermission_third5` instead of between third3 and third4
+- Fixed 8-4's NOPE string are not translated
+- Fixed the loading text will not change back when switch to english
+- Fixed the death sequence will not translate on certain scenes like prime sanctums
+- Fixed the bonus got from dead enemy that fall in the DeathZone are not grey
+- Fixed the second paragraph of intermission1 have a extra linebreak between `act1_intermission_second4` and `act1_intermission_second6`
+- Fixed the DevMuseum's chess board win text are not translated
+- Fixed the P in the gun's color unlock text cannot be changed after game launching
+
+Field change:
+- Add `metadata.supportDubbing` to indicate the translation have dubbing and the mod will add it to the option of voice language
+- Add `cyberGrind.cybergrind_themesCustomGlowIntensity_none` for translates the text when the slider reaches it's min value
+
+These stuff are for the new setting UI:
+- Add `options.language_displayLanguage`
+- Add `options.language_voiceLanguage`
+- Add `options.language_languageFolder`
+- Add `options.language_open`
+
+- Remove `options.language_Languages`
+- Remove `options.language_openLanguageFolder`
+
+These stuff are removed cuz they are no longer used:
+- Remove `body` and `body.bodyName`
+- Remove `cyberGrind.cybergrind_currentWave`
+- Remove `cheats.cheats_categoryItems`
+- Remove `metadata.minimumModVersion`
+- Remove `metadata.langHinduNumbers`
+- Remove `metadata.tmFontSize`
+- Remove `metadata.fonts` and its fields `MainFont`, `MuseumFont`, `TerminalFont`, `SecretTerminalFont`, `UseFallback`
+- Remove `frontend.mainmenu_mods`
+- Remove `frontend.mainmenu_restart`
+- Remove `shop.shop_tipoftheday`
+- Remove `shop.shop_menu`
+- Remove `shop.shop_sandboxTitle`
+
+Behaviour change:
+- Enable the 8-3's OUT OF ORDER text's autosizing
+- Remove the hardcoded colon after TOTAL in result screen
+
 ## 1.4.2
 Fix:
 - Fixed the CustomPattern's enable button will not be translated unless you clicked it in first time
@@ -139,4 +187,3 @@ json's field change:
 
 ## 1.0.1
 - fixed certain style doesn't translate, why f some style bonus doesn't using the dict?
-
