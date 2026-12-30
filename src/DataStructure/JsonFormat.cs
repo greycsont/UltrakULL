@@ -368,6 +368,8 @@ public class CG
     public string cybergrind_themesCustomTop;
     [DefaultValue("Glow Intensity")]
     public string cybergrind_themesCustomGlowIntensity;
+    [DefaultValue("None")]
+    public string cybergrind_themesCustomGlowIntensity_none;
 
     [DefaultValue("Fog")]
     public string cybergrind_themesCustomFog;

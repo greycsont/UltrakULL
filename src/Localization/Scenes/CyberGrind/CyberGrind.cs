@@ -233,6 +233,11 @@ public static class CyberGrind
         themeCustom.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.cyberGrind.cybergrind_themesCustomGlowIntensity,
             path: ["Panel", "Window", "Glow Intensity", "Title"]);
 
+        themeCustom.Localize<SliderValueToText>(slider =>
+        {
+            slider.ifMin = LanguageManager.CurrentLanguage.cyberGrind.cybergrind_themesCustomGlowIntensity_none.Or(slider.ifMin);
+        },  path: ["Panel", "Window", "Glow Intensity", "Slider", "Value"]);
+
         themeCustom.Localize<TextMeshProUGUI>(LanguageManager.CurrentLanguage.cyberGrind.cybergrind_themesCustomFogColor,
             path: ["Panel", "Window", "Fog Control", "Color", "Text"]);
 
