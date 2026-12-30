@@ -48,9 +48,9 @@ public static class LanguageOptions
         languageSettingsCategory = ScriptableObject.CreateInstance<SettingsCategory>();
         languageSettingsCategory.title = "Language";
         languageSettingsCategory.items = new List<SettingsItem> { languageItem, voiceItem, folderItem };
-        
+
         var openLanguageFolderEvent = new UnityEvent();
-        openLanguageFolderEvent.AddListener(() => Application.OpenURL(ConfigPaths.LanguagesDirectory));
+        openLanguageFolderEvent.AddListener(() => Application.OpenURL(ConfigPaths.RootDirectory));
         openLanguageFolderSettingsButtonEvent = new SettingsButtonEvent
         {
             buttonItem = folderItem,
