@@ -1,3 +1,6 @@
+## 1.5.1
+- Change the copyright of LGPL back to FSF (silly mistake lmao)
+
 ## 1.5.0
 New:
 - Moved the legacy UI to the base game's built-in UI system (the reason to call it `system` because it's... ehhh source code's logic is messy)
