@@ -2,10 +2,8 @@ using System;
 using System.Collections.Generic;
 using HarmonyLib;
 using UnityEngine;
-using UltrakULL.json;
 using TMPro;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(BloodCheckerManager))]
 public static class Level7SecretPatch

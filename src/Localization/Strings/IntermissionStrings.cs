@@ -1,10 +1,8 @@
-using UltrakULL.json;
-
 using static UltrakULL.SceneObjects;
 
 namespace UltrakULL;
 
-public static class IntermissionStrings
+public static class IntermissionRandomPlaceholder
 {
     //In the intermission, the ▼ symbol in strings is used to denote pauses.
     //The } symbol fades in the background panel used.

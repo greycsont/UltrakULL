@@ -1,8 +1,6 @@
 using HarmonyLib;
 using TMPro;
-using UltrakULL.json;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 //@Override
 //Overrides OnEnable from the GunColorTypeGetter class. Used for the Soul Orb checker.

@@ -3,10 +3,8 @@ using System.Collections.Generic;
 using System.Reflection;
 using System.Reflection.Emit;
 using HarmonyLib;
-using UltrakULL.json;
 using UnityEngine;
-
-namespace UltrakULL.Harmony_Patches.Subtitles;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(GabrielVoice))]
 public static class GabrielSubtitlesSwap

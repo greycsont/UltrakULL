@@ -1,13 +1,11 @@
 using HarmonyLib;
 using TMPro;
-using UltrakULL.json;
 using UnityEngine;
 using UnityEngine.Animations;
 using UnityEngine.UI;
 
 using static UltrakULL.SceneObjects;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(FishingHUD))]
 public static class FishingHUDPatch

@@ -1,6 +1,5 @@
 using HarmonyLib;
 using UnityEngine.UI;
-using UltrakULL.json;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -11,8 +10,7 @@ using System.Reflection.Emit;
 
 
 using static UltrakULL.SceneObjects;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 // Main menu
 [HarmonyPatch(typeof(LevelSelectLeaderboard))]

@@ -1,8 +1,6 @@
 using UnityEngine.UI;
 using AngryLevelLoader.Notifications;
 using HarmonyLib;
-
-using UltrakULL.json;
 using System.Collections.Generic;
 using System.Reflection;
 

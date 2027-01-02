@@ -1,9 +1,8 @@
 using System.Collections.Generic;
 using System.Linq;
 using BepInEx;
-using UltrakULL.json;
 using UnityEngine;
-using static UltrakULL.audio.AudioSwapper;
+using static UltrakULL.AudioSwapper;
 using static System.IO.Path;
 
 using static UltrakULL.SceneObjects;

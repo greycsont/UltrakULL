@@ -1,7 +1,5 @@
 using HarmonyLib;
-using UltrakULL.json;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(RumbleManager))]
 public class RumbleOptionsPatch

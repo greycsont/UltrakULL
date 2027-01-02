@@ -1,10 +1,7 @@
 using System;
 using HarmonyLib;
-using UltrakULL.json;
 using TMPro;
-
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 // Localizes keybinding strings shown by TextGetControl (e.g. "Space", "LMB + R") into
 // the current language via the input-string table.

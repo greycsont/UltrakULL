@@ -1,14 +1,12 @@
 using HarmonyLib;
 using TMPro;
-using UltrakULL.json;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 
 using static UltrakULL.SceneObjects;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(SceneHelper))]
 public class SceneHelperPatch

@@ -2,11 +2,10 @@ using System;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
-using UltrakULL.json;
 using System.Data;
 using System.Threading.Tasks;
 
-using static UltrakULL.json.LanguageManager;
+using static UltrakULL.LanguageManager;
 using static UltrakULL.SceneObjects;
 
 namespace UltrakULL;

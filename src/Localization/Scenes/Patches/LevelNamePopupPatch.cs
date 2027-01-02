@@ -1,10 +1,7 @@
 using System;
 using HarmonyLib;
-using UltrakULL.json;
 using UnityEngine;
-
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 //@Override
 //Overrides the NameAppear function from LevelNamePopup. Used for showing layer and level names at the start of a level.

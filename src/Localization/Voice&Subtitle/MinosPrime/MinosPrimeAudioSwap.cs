@@ -1,11 +1,7 @@
 using HarmonyLib;
 using System.IO;
-using UltrakULL.audio;
-using UltrakULL.json;
 using UnityEngine;
-
-
-namespace UltrakULL.Harmony_Patches.AudioSwaps;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(MinosPrime), "Start")]
 public class MinosPrimeAudioSwap

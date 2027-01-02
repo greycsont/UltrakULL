@@ -1,8 +1,5 @@
 using System;
 using System.Text;
-
-using UltrakULL.json;
-
 //This class is for managing and returning the layer names, and level names, of each scene.
 //This is in a seperate class and not part of scene classes, as the layer/lavel strings are private and can't simply be put in the
 //corresponding classes.

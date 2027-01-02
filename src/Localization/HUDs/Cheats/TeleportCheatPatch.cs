@@ -3,8 +3,6 @@ using System.Reflection;
 using System.Reflection.Emit;
 using HarmonyLib;
 using TMPro;
-using UltrakULL.json;
-
 using static UltrakULL.SceneObjects;
 
 namespace UltrakULL;

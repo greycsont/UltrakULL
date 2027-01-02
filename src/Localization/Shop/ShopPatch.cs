@@ -2,14 +2,12 @@ using System.IO;
 using HarmonyLib;
 using Sandbox;
 using TMPro;
-using UltrakULL.json;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 using static UltrakULL.SceneObjects;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(ShopZone))]
 public class ShopPatch

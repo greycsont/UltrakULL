@@ -3,10 +3,8 @@ using System.Collections.Generic;
 using System.Text;
 using TMPro;
 using UnityEngine;
-using UltrakULL.json;
-
 using static UltrakULL.SceneObjects;
-using static UltrakULL.json.LanguageManager;
+using static UltrakULL.LanguageManager;
 using UnityEngine.Video;
 
 namespace UltrakULL;

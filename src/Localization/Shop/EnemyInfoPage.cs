@@ -1,10 +1,8 @@
 using HarmonyLib;
 using UnityEngine.UI;
-using UltrakULL.json;
 using System;
 using TMPro;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 //@Override
 //Overrides the DisplayInfo method from the EnemyInfoPage class. This is to allow swapping out of monster bios in the shop.

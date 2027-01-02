@@ -11,8 +11,6 @@ using GameConsole.CommandTree;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
 using plog;
-using UltrakULL.json;
-
 namespace UltrakULL;
 
 public sealed class CommandToRegister : CommandRoot, IConsoleLogger

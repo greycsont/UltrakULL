@@ -1,11 +1,7 @@
 using System.IO;
 using HarmonyLib;
-using UltrakULL.audio;
-using UltrakULL.json;
 using UnityEngine;
-
-
-namespace UltrakULL.Harmony_Patches.AudioSwaps;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(SisyphusPrime), "Start")]
 public class SisyphusPrimeAudioSwap

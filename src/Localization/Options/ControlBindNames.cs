@@ -2,13 +2,11 @@ using System;
 using System.Collections.Generic;
 using HarmonyLib;
 using TMPro;
-using UltrakULL.json;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 using static UltrakULL.SceneObjects;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(ControlsOptions))]
 public class LocalizeControlSections

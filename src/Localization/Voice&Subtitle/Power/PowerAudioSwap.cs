@@ -1,11 +1,8 @@
 using System.IO;
 using HarmonyLib;
 using ScriptableObjects;
-using UltrakULL.audio;
-using UltrakULL.json;
 using UnityEngine;
-
-namespace UltrakULL.Harmony_Patches.AudioSwaps;
+namespace UltrakULL;
 
 /// <summary>
 /// Warning: It's MonoSingleton

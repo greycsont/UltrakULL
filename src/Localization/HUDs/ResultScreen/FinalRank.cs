@@ -3,9 +3,7 @@ using System.Reflection;
 using System.Reflection.Emit;
 using HarmonyLib;
 using TMPro;
-using UltrakULL.json;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 //@Override
 //Overrides the SetInfo method from the FinalRank class. This is needed to swap text in the extra into box on the results screen.

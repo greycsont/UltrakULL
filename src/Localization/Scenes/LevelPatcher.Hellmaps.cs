@@ -1,9 +1,7 @@
 using TMPro;
 using UnityEngine;
-using UltrakULL.json;
-
 using static UltrakULL.SceneObjects;
-using static UltrakULL.json.LanguageManager;
+using static UltrakULL.LanguageManager;
 namespace UltrakULL;
 
 public static partial class LevelPatcher

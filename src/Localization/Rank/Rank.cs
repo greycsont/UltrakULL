@@ -4,11 +4,9 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using UltrakULL.json;
 using UnityEngine.UI;
 using TMPro;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(FinalRank), "SetRank")]
 public static class FinalRank_SetRankPatch

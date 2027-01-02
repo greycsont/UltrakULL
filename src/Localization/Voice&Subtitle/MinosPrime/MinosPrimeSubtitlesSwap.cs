@@ -1,9 +1,7 @@
 using System.Collections.Generic;
 using System.Reflection;
 using HarmonyLib;
-using UltrakULL.json;
-
-namespace UltrakULL.Harmony_Patches.Subtitles;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(MinosPrime))]
 public class MinosPrimeSubtitlesSwap

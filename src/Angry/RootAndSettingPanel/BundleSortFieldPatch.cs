@@ -1,7 +1,5 @@
 using HarmonyLib;
 using AngryLevelLoader.Fields;
-using UltrakULL.json;
-
 namespace UltrakULL;
 
 [HarmonyPatch(typeof(BundleSortField))]

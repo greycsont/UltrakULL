@@ -2,9 +2,7 @@ using HarmonyLib;
 using Sandbox;
 using TMPro;
 using UnityEngine;
-using UltrakULL.json;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(StatsDisplay), "UpdateDisplay")]
 public static class StatsPatchclass

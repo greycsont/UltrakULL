@@ -1,8 +1,6 @@
 using HarmonyLib;
 using AngryLevelLoader.Fields;
 using TMPro;
-using UltrakULL.json;
-
 namespace UltrakULL;
 
 [HarmonyPatch(typeof(OnlineStatusFilterField))]

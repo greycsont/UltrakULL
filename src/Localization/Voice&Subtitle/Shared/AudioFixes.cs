@@ -1,7 +1,5 @@
 using HarmonyLib;
-using UltrakULL.json;
-
-namespace UltrakULL.Harmony_Patches.AudioSwaps;
+namespace UltrakULL;
 
 // Rebind scene audio after checkpoint restarts.
 [HarmonyPatch(typeof(NewMovement))]

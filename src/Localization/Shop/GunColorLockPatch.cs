@@ -2,8 +2,6 @@ using HarmonyLib;
 using System.Collections.Generic;
 using System.Reflection;
 using System.Reflection.Emit;
-using UltrakULL.json;
-
 namespace UltrakULL;
 
 [HarmonyPatch(typeof(GunColorLock))]

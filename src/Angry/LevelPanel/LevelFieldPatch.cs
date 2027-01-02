@@ -1,7 +1,6 @@
 using HarmonyLib;
 using AngryLevelLoader.Fields;
 using AngryLevelLoader.Containers;
-using UltrakULL.json;
 using PluginConfig.API.Functionals;
 using AngryLevelLoader.DataTypes;
 using UnityEngine.UI;

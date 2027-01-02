@@ -5,11 +5,8 @@ using System.Linq;
 using System.Reflection;
 using BepInEx.Logging;
 using Newtonsoft.Json;
-using UltrakULL.Harmony_Patches;
-
 using static UltrakULL.SceneObjects;
-
-namespace UltrakULL.json;
+namespace UltrakULL;
 
 /// <summary>
 /// Loads every installed language from disk, selects the active one, and

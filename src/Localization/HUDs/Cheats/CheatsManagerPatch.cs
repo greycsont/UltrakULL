@@ -3,9 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.Reflection.Emit;
 using TMPro;
-using UltrakULL.json;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(CheatsManager))]
 public static class CheatsManagerPatch

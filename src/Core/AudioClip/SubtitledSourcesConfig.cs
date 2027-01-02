@@ -1,8 +1,6 @@
 using System.Collections.Generic;
 using System.Linq;
 using Newtonsoft.Json;
-using UltrakULL.json;
-
 namespace UltrakULL;
 
 public class SubtitledSourcesConfig

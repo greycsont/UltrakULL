@@ -1,12 +1,8 @@
 using HarmonyLib;
 using TMPro;
 using UnityEngine.UI;
-using UltrakULL.json;
-
 using UnityEngine;
-
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 //@Override
 //Overrides the UpdateMoney method from the VariationInfo class. This is needed to patch the "ALREADY OWNED" string, and will save having to change every single seperate button containing this string in the shop.

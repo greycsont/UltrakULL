@@ -2,15 +2,11 @@ using System;
 using HarmonyLib;
 using UnityEngine;
 using UnityEngine.UI;
-
-using UltrakULL.json;
-
 using System.IO;
 using TMPro;
 
 using static UltrakULL.SceneObjects;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(SaveLoadFailMessage), "DisplayMergeConsentInstance")]
 public static class LocalizeSaveLoadFailMessage

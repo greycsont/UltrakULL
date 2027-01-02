@@ -1,4 +1,3 @@
-using UltrakULL.json;
 using TMPro;
 using UnityEngine;
 

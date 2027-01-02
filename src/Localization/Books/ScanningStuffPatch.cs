@@ -1,12 +1,10 @@
 using HarmonyLib;
 using TMPro;
-using UltrakULL.json;
 using UnityEngine;
 using UnityEngine.UI;
 
 using static UltrakULL.SceneObjects;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 //@Override
 //Overrides ScanBook from the ScanningStuff class, for the "scanning" panel and book translations.

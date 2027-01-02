@@ -3,9 +3,7 @@ using System.Collections.Generic;
 using System.Reflection;
 using System.Reflection.Emit;
 using HarmonyLib;
-using UltrakULL.json;
-
-namespace UltrakULL.Harmony_Patches.Subtitles;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(Mandalore))]
 public static class MandaloreSubtitlesSwap
@@ -17,9 +15,9 @@ public static class MandaloreSubtitlesSwap
     private readonly struct Dialog
     {
         public readonly string Color;
-        public readonly Func<json.Subtitles, string> GetTranslation;
+        public readonly Func<Subtitles, string> GetTranslation;
 
-        public Dialog(string color, Func<json.Subtitles, string> getTranslation)
+        public Dialog(string color, Func<Subtitles, string> getTranslation)
         {
             Color = color;
             GetTranslation = getTranslation;

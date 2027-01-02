@@ -1,10 +1,7 @@
 using HarmonyLib;
-using UltrakULL.json;
 using UnityEngine;
 using UnityEngine.UI;
-
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 // Attaches a TMPTwin to every non-English UnityEngine.UI.Text so it can render non-Latin
 // glyphs through a TMP twin. This is the only hook: the twin's creation, syncing and

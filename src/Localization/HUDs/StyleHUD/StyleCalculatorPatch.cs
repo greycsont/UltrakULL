@@ -1,9 +1,6 @@
 using HarmonyLib;
 using TMPro;
 using UnityEngine;
-
-using UltrakULL.json;
-
 namespace UltrakULL;
 
 [HarmonyPatch(typeof(StyleCalculator))]

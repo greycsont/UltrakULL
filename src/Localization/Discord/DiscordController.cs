@@ -1,12 +1,8 @@
 using HarmonyLib;
 using System;
 using UnityEngine.SceneManagement;
-using UltrakULL.json;
-
-
 using static UltrakULL.SceneObjects;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 //@Override
 //Overrides the SendActivity method from the DiscordController class to localize strings

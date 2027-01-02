@@ -7,9 +7,6 @@ using PluginConfig.API;
 using PluginConfig.API.Decorators;
 using PluginConfig.API.Functionals;
 using HarmonyLib;
-using UltrakULL.json;
-
-
 using cm = AngryLevelLoader.Managers.ConfigManager;
 
 namespace UltrakULL;

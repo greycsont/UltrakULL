@@ -1,8 +1,6 @@
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
-using UltrakULL.json;
-
 using static UltrakULL.SceneObjects;
 
 namespace UltrakULL;

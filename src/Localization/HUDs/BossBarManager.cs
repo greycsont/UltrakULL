@@ -1,9 +1,6 @@
 using System.Collections.Generic;
 using HarmonyLib;
-using UltrakULL.json;
-
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(BossBarManager))]
 public static class LocalizeBossBar

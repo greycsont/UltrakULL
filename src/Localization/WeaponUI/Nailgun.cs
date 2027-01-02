@@ -10,9 +10,7 @@ using static UnityEngine.GraphicsBuffer;
 using TMPro;
 using System.IO;
 using System.Reflection;
-using UltrakULL.json;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(Nailgun))]
 public static class NailgunPatch

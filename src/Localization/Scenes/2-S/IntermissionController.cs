@@ -1,11 +1,9 @@
 using System.Text.RegularExpressions;
 using HarmonyLib;
-using UltrakULL.json;
 using UnityEngine;
 using UnityEngine.UI;
 using static UltrakULL.SceneObjects;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(IntermissionController))]
 public static class LocalizeIntermission
@@ -25,7 +23,7 @@ public static class LocalizeIntermission
         ___txt.verticalOverflow = VerticalWrapMode.Overflow;
         ___fullString = ___txt.text;
         ___txt.text = "";
-        ___fullString = IntermissionStrings.GetIntermissionString(___fullString);
+        ___fullString = IntermissionRandomPlaceholder.GetIntermissionString(___fullString);
         ___txt.text = ___fullString;
 
         if (GetCurrentSceneName() == "Level 2-S")

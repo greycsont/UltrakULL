@@ -4,9 +4,7 @@ using System.Linq;
 using SettingsMenu.Components;
 using SettingsMenu.Models;
 using UnityEngine;
-using UltrakULL.json;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 
 [HarmonyPatch(typeof(SettingsPageBuilder))]

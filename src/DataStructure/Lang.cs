@@ -5,8 +5,7 @@ using System.Linq;
 using Newtonsoft.Json;
 using TMPro;
 using UnityEngine;
-
-namespace UltrakULL.json;
+namespace UltrakULL;
 
 /// <summary>
 /// What a stupid shit that i've ever write

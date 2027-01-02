@@ -2,10 +2,8 @@ using HarmonyLib;
 using System;
 using System.Globalization;
 using TMPro;
-using UltrakULL.json;
 using UnityEngine;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(Speedometer))]
 public static class SpeedometerPatch

@@ -1,11 +1,9 @@
 using HarmonyLib;
 using System;
 using TMPro;
-using UltrakULL.json;
 using UnityEngine;
 using UnityEngine.UI;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 // This patch is for:
 //  Sandbox and Cybergrind's shops

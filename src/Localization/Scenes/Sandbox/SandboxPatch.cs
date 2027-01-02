@@ -4,12 +4,8 @@ using Sandbox;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
-
-using UltrakULL.json;
-
 using static UltrakULL.SceneObjects;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(SandboxHud), "BuildSavesMenu")]
 public static class SandboxHudPatch

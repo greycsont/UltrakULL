@@ -2,15 +2,13 @@ using System.Collections.Generic;
 using System.Reflection;
 using System.Reflection.Emit;
 using HarmonyLib;
-using UltrakULL.json;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-using static UltrakULL.json.LanguageManager;
+using static UltrakULL.LanguageManager;
 using static UltrakULL.SceneObjects;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 //@Override
 //This only patches the ERROR and OK in the intro.

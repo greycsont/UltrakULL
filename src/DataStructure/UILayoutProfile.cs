@@ -1,7 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
-
-namespace UltrakULL.json;
+namespace UltrakULL;
 
 /// <summary>
 /// Example layout.json:

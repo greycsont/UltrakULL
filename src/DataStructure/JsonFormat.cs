@@ -3,8 +3,7 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Reflection;
 using Newtonsoft.Json;
-
-namespace UltrakULL.json;
+namespace UltrakULL;
 
 public class JsonFormat
 {
@@ -26,7 +25,7 @@ public class JsonFormat
     public FishingStrings fishing = new();
     public WashingStrings washing = new();
 
-    public PauseMenu pauseMenu = new();
+    public PauseMenuStrings pauseMenu = new();
     public Option options = new();
 
     public Levels levelNames = new();
@@ -2944,7 +2943,7 @@ public class Book
 
 }
 
-public class PauseMenu
+public class PauseMenuStrings
 {
     [DefaultValue("PAUSED")]
     public string pause_title;

@@ -1,13 +1,10 @@
 using HarmonyLib;
-using UltrakULL.json;
 using UnityEngine;
 using UnityEngine.UI;
 using System;
 using System.Linq;
 using TMPro;
-
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 //@Override
 //Overrides checkScore function from the vanilla game. This translates level names, as well as if challenges have been completed or not. POSTFIX.

@@ -1,7 +1,5 @@
 using HarmonyLib;
 using TMPro;
-using UltrakULL.json;
-
 namespace UltrakULL;
 
 [HarmonyPatch(typeof(PauseMenu))]

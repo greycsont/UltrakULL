@@ -1,8 +1,6 @@
 using System;
-using UltrakULL.json;
 using UnityEngine;
-
-namespace UltrakULL.audio;
+namespace UltrakULL;
 
 public static class AudioSwapper
 {

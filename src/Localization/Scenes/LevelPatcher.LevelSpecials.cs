@@ -2,7 +2,6 @@ using System;
 using System.Text.RegularExpressions;
 using TMPro;
 using UnityEngine;
-using UltrakULL.json;
 using UnityEngine.UI;
 using static UltrakULL.SceneObjects;
 

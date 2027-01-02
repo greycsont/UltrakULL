@@ -2,11 +2,9 @@ using HarmonyLib;
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using UltrakULL.json;
 using UnityEngine;
 using UnityEngine.Assertions.Must;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(StyleHUD))]
 public static class StyleHudPatch

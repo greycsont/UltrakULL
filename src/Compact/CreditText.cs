@@ -1,5 +1,4 @@
 using TMPro;
-using UltrakULL.json;
 using UnityEngine;
 
 namespace UltrakULL;

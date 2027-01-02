@@ -1,6 +1,6 @@
 using HarmonyLib;
 
-using static UltrakULL.json.LanguageManager;
+using static UltrakULL.LanguageManager;
 
 
 namespace UltrakULL;

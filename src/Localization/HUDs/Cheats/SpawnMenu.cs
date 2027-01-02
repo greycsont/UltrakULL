@@ -1,9 +1,6 @@
 using System;
 using HarmonyLib;
-using UltrakULL.json;
-
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 //@Override
 //Overrides the CreateButtons function from the SpawnMenu class for translating spawner arm menu sections.

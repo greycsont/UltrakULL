@@ -1,10 +1,8 @@
 using HarmonyLib;
 using UnityEngine.UI;
-using UltrakULL.json;
 using System;
 using TMPro;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 //@Override
 //Overrides Check from the vanilla game. Used for persistant difficulty strings across all scenes.

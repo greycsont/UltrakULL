@@ -4,8 +4,6 @@ using System.Reflection.Emit;
 using AngryLevelLoader.Managers;
 using AngryLevelLoader.UserInterface;
 using HarmonyLib;
-using UltrakULL.json;
-
 namespace UltrakULL;
 
 [PatchTrigger("AngryLevelLoader.Plugin", "ScanForLevels")]

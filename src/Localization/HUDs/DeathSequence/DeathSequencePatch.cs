@@ -2,9 +2,6 @@ using HarmonyLib;
 using TMPro;
 
 using static UltrakULL.SceneObjects;
-
-using UltrakULL.json;
-
 namespace UltrakULL;
 
 [HarmonyPatch(typeof(DeathSequence))]

@@ -1,10 +1,7 @@
 using HarmonyLib;
 using System.Linq;
 using TMPro;
-using UltrakULL.json;
-
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 public class JukeboxPatch
 {

@@ -1,9 +1,7 @@
 using HarmonyLib;
 using UnityEngine;
 using TMPro;
-using UltrakULL.json;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(MoneyText))]
 public static class MoneyTextPatch

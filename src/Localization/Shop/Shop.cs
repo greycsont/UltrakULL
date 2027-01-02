@@ -5,8 +5,6 @@ using System.Text;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
-using UltrakULL.json;
-
 using static UltrakULL.SceneObjects;
 
 namespace UltrakULL;

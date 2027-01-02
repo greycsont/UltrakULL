@@ -4,8 +4,6 @@ using System.Linq;
 using AngryLevelLoader.Managers;
 using AngryLevelLoader.UserInterface;
 using HarmonyLib;
-using UltrakULL.json;
-
 namespace UltrakULL;
 
 [HarmonyPatch(typeof(OnlineLevelsList))]

@@ -1,8 +1,5 @@
 using UnityEngine.UI;
 using HarmonyLib;
-
-using UltrakULL.json;
-
 namespace UltrakULL;
 
 [HarmonyPatch(typeof(AngryLevelLoader.Notifications.DeleteBundleNotification))]

@@ -2,9 +2,7 @@ using HarmonyLib;
 using System;
 using UnityEngine;
 using UnityEngine.UI;
-using UltrakULL.json;
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 
 //@Override

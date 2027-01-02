@@ -5,8 +5,7 @@ using System.IO;
 using System.Linq;
 using UnityEngine;
 using UnityEngine.Networking;
-
-namespace UltrakULL.audio;
+namespace UltrakULL;
 
 internal sealed class AudioLoader
 {

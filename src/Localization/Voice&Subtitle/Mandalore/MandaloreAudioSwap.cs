@@ -1,12 +1,8 @@
 using System;
 using System.IO;
 using HarmonyLib;
-using UltrakULL.audio;
-using UltrakULL.json;
 using UnityEngine;
-
-
-namespace UltrakULL.Harmony_Patches.AudioSwaps;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(Mandalore), "Start")]
 public static class MandaloreAudioSwap

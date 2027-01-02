@@ -3,11 +3,8 @@ using UnityEngine;
 using UnityEngine.UI;
 using System;
 using TMPro;
-using UltrakULL.json;
 using UltrakULL;
-
-
-namespace UltrakULL.Harmony_Patches;
+namespace UltrakULL;
 
 [HarmonyPatch(typeof(CutsceneSkipText))]
 public static class CutsceneSkipTextPatch

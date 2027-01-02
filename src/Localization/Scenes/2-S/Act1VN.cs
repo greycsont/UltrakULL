@@ -2,8 +2,6 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
-using UltrakULL.json;
-
 using static UltrakULL.SceneObjects;
 
 namespace UltrakULL;

@@ -1,6 +1,5 @@
 using HarmonyLib;
 using AngryLevelLoader.Fields;
-using UltrakULL.json;
 using UnityEngine.UI;
 
 namespace UltrakULL;

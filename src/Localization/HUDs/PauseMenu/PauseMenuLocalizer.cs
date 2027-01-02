@@ -1,9 +1,7 @@
 using System;
 using UnityEngine;
 using TMPro;
-using UltrakULL.json;
-
-using static UltrakULL.json.LanguageManager;
+using static UltrakULL.LanguageManager;
 using static UltrakULL.SceneObjects;
 
 namespace UltrakULL;

@@ -1,6 +1,4 @@
 using System.Collections.Generic;
-using UltrakULL.json;
-
 namespace UltrakULL;
 
 public static class AngryLevelText

@@ -1,8 +1,6 @@
 using System.Security.Cryptography;
 using HarmonyLib;
 using UltrakULL;
-using UltrakULL.json;
-
 namespace UltrakULL;
 
 [HarmonyPatch(typeof(RaceRingTracker))]
